@@ -1,0 +1,2642 @@
+year,make,model,track_length_in,lug_height_in,track_ply,oem_track,stud_type_required,fasttrac_series
+2001,Arctic Cat,PANTERA 1000,136,0.75,2,,standard,Top Gun II
+2001,Arctic Cat,PANTERA 370,136,0.75,2,,standard,Top Gun II
+2001,Arctic Cat,PANTERA 440/ESR,136,0.75,2,,standard,Top Gun II
+2001,Arctic Cat,PANTERA 500,136,0.75,2,,standard,Top Gun II
+2001,Arctic Cat,PANTERA 580 EFI,136,0.75,2,,standard,Top Gun II
+2001,Arctic Cat,PANTERA 600,136,0.75,2,,standard,Top Gun II
+2001,Arctic Cat,THUNDERCAT,121,0.85,2,,standard,Top Gun II
+2001,Arctic Cat,Z 370/ES,121,0.75,2,,standard,Top Gun II
+2001,Arctic Cat,Z 440/ES,121,0.75,2,,standard,Top Gun II
+2001,Arctic Cat,ZL 500 EFI/ESR,121,0.85,2,,standard,Top Gun II
+2001,Arctic Cat,ZL 550 ESR,121,0.85,2,,standard,Top Gun II
+2001,Arctic Cat,ZL 600 EFI/ESR,121,0.85,2,,standard,Top Gun II
+2001,Arctic Cat,ZL 800 ESR,121,1.0,2,,standard,Top Gun II
+2001,Arctic Cat,ZR 500,121,0.85,2,,standard,Top Gun II
+2001,Arctic Cat,ZR 500 EFI,121,0.85,2,,standard,Top Gun II
+2001,Arctic Cat,ZR 600,121,0.85,2,,standard,Top Gun II
+2001,Arctic Cat,ZR 600 EFI,121,0.85,2,,standard,Top Gun II
+2001,Arctic Cat,ZR 800,121,1.0,2,,standard,Top Gun II
+2001,Arctic Cat,ZRT 600,121,0.85,2,,standard,Top Gun II
+2001,Arctic Cat,ZRT 800,121,0.85,2,,standard,Top Gun II
+2002,Arctic Cat,4 STROKE TOURING,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,4 STROKE TRAIL,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,PANTERA 440,136,0.75,2,,standard,Top Gun II
+2002,Arctic Cat,PANTERA 570 ESR,136,0.75,2,,standard,Top Gun II
+2002,Arctic Cat,PANTERA 570 R,136,0.75,2,,standard,Top Gun II
+2002,Arctic Cat,PANTERA 600 EFI,136,0.75,2,,standard,Top Gun II
+2002,Arctic Cat,PANTERA 800 EFI,136,0.75,2,,standard,Top Gun II
+2002,Arctic Cat,THUNDERCAT,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,Z 370/ES,121,0.75,2,,standard,Top Gun II
+2002,Arctic Cat,Z 440/ES,121,0.75,2,,standard,Top Gun II
+2002,Arctic Cat,Z 570,121,0.85,2,,standard,Top Gun II
+2002,Arctic Cat,Z 570 EFI,121,0.85,2,,standard,Top Gun II
+2002,Arctic Cat,Z 570 SS,121,0.85,2,,standard,Top Gun II
+2002,Arctic Cat,ZL 500,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,ZL 550 ESR,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,ZL 600 EFI SS,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,ZL 600 EFI/ESR,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,ZL 800 EFI SS,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,ZL 800 EFI/ESR,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,ZR 500,121,0.85,2,,standard,Top Gun II
+2002,Arctic Cat,ZR 500 EFI,121,0.85,2,,standard,Top Gun II
+2002,Arctic Cat,ZR 600,121,0.85,2,,standard,Top Gun II
+2002,Arctic Cat,ZR 600 EFI,121,0.85,2,,standard,Top Gun II
+2002,Arctic Cat,ZR 800,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,ZR 800 EFI,121,1.0,2,,standard,Top Gun II
+2002,Arctic Cat,ZRT 600,121,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,4-STROKE TOURING,136,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,4-STROKE TRAIL,121,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,FIRECAT F5,128,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,FIRECAT F5 SNO PRO,128,1.375,2,,standard,Top Gun II
+2003,Arctic Cat,FIRECAT F7,128,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,FIRECAT F7 SNO PRO,128,1.375,2,,standard,Top Gun II
+2003,Arctic Cat,PANTERA 550,136,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,PANTERA 570 ESR,136,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,PANTERA 600,136,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,PANTERA 800,136,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,Z370/ALL,121,0.75,2,,standard,Top Gun II
+2003,Arctic Cat,Z440 ESR,121,0.75,2,,standard,Top Gun II
+2003,Arctic Cat,Z570/ALL,121,0.85,2,,standard,Top Gun II
+2003,Arctic Cat,ZL 500 ALL,121,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,ZL 600 EFI ALL,121,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,ZL 800 EFI ALL,121,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,ZR 800 EFI,121,1.0,2,,standard,Top Gun II
+2003,Arctic Cat,ZR 900,121,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,660 TOURING,136,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,660 TOURING TURBO,136,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,660 TURBO,121,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,F5 FIRECAT/EFI,128,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,F5 SNOPRO,128,1.375,2,,standard,Top Gun II
+2004,Arctic Cat,F6 FIRECAT/EFI,128,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,F6 SNOPRO,128,1.375,2,,standard,Top Gun II
+2004,Arctic Cat,F7 FIRECAT/EFI,128,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,F7 SNOPRO,128,1.375,2,,standard,Top Gun II
+2004,Arctic Cat,PANTERA 370,136,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,PANTERA 550,136,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,PANTERA 570,136,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,PANTERA 600,136,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,PANTERA 800,136,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,SABERCAT 500/LX,128,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,SABERCAT 600 EFI,128,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,SABERCAT 700 EFI,128,1.0,2,,standard,Top Gun II
+2004,Arctic Cat,Z370LX/Z,121,0.75,2,,standard,Top Gun II
+2004,Arctic Cat,Z440LX,121,0.75,2,,standard,Top Gun II
+2004,Arctic Cat,Z570/LX,121,0.85,2,,standard,Top Gun II
+2004,Arctic Cat,ZR 900,121,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,660 TOURING,136,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,660 TOURING TURBO,136,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,660 TURBO,121,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,F5 FIRECAT,128,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,F5 FIRECAT SNO PRO,128,1.375,2,,standard,Top Gun II
+2005,Arctic Cat,F6 FIRECAT EXT,144,1.25,2,,standard,Top Gun II
+2005,Arctic Cat,F6 FIRECAT SNO PRO,128,1.375,2,,standard,Top Gun II
+2005,Arctic Cat,F6 FIRECAT/EFI,128,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,F7 FIRECAT EXT,144,1.25,2,,standard,Top Gun II
+2005,Arctic Cat,F7 FIRECAT SNO PRO,128,1.375,2,,standard,Top Gun II
+2005,Arctic Cat,F7 FIRECAT/EFI,128,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,PANTERA 550,136,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,PANTERA 570,136,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,PANTERA 600,136,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,SABER CAT 500/LX,128,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,SABER CAT 600 EFI/LX,128,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,SABER CAT 600 EXT,128,1.25,2,,standard,Top Gun II
+2005,Arctic Cat,SABER CAT 700 EFI/LX,128,1.0,2,,standard,Top Gun II
+2005,Arctic Cat,SABER CAT 700 EXT,128,1.25,2,,standard,Top Gun II
+2005,Arctic Cat,Z370LX/Z,121,0.75,2,,standard,Top Gun II
+2005,Arctic Cat,Z440LX,121,0.75,2,,standard,Top Gun II
+2005,Arctic Cat,Z570/LX,121,0.85,2,,standard,Top Gun II
+2005,Arctic Cat,ZR 900,121,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,660 TOURING,136,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,660 TURBO ST/LE,121,1.25,2,,standard,Top Gun II
+2006,Arctic Cat,660 TURBO TOURING,136,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,900 SNOPRO,121,1.375,2,,standard,Top Gun II
+2006,Arctic Cat,CROSSFIRE 6,136,1.25,2,,standard,Top Gun II
+2006,Arctic Cat,CROSSFIRE 6 SNOPRO,136,1.375,2,,standard,Top Gun II
+2006,Arctic Cat,CROSSFIRE 7,136,1.25,2,,standard,Top Gun II
+2006,Arctic Cat,CROSSFIRE 7 SNOPRO,136,1.375,2,,standard,Top Gun II
+2006,Arctic Cat,F5,128,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,F5 SNOPRO,128,1.375,2,,standard,Top Gun II
+2006,Arctic Cat,F6 EFI,128,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,F6 SNOPRO,128,1.375,2,,standard,Top Gun II
+2006,Arctic Cat,F7 EFI,128,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,F7 SNOPRO,128,1.375,2,,standard,Top Gun II
+2006,Arctic Cat,PANTERA 370,136,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,PANTERA 570,136,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,PANTERA 600,136,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,SABER CAT 500 EFI/LX,128,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,SABER CAT 600 LX,128,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,SABER CAT 700 EXT,144,1.25,2,,standard,Top Gun II
+2006,Arctic Cat,SABER CAT 700 LX,128,1.0,2,,standard,Top Gun II
+2006,Arctic Cat,Z370/LX,121,0.75,2,,standard,Top Gun II
+2006,Arctic Cat,Z440/LX,121,0.75,2,,standard,Top Gun II
+2006,Arctic Cat,Z570/LX,121,0.85,2,,standard,Top Gun II
+2006,Arctic Cat,ZR 900 EFI,121,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,CROSSFIRE 1000 / Sno Pro,136,1.25,2,,standard,Top Gun II
+2007,Arctic Cat,CROSSFIRE 500,136,1.25,2,,standard,Top Gun II
+2007,Arctic Cat,CROSSFIRE 600,136,1.25,2,,standard,Top Gun II
+2007,Arctic Cat,CROSSFIRE 800 / Sno Pro,136,1.25,2,,standard,Top Gun II
+2007,Arctic Cat,F1000 / Sno Pro,128,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,F5 / LXR,128,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,F6 / LXR / Sno Pro,128,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,F8 / LXR / Sno Pro,128,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,JAGUAR Z1,128,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,PANTHER 370,136,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,PANTHER 570,136,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,PANTHER 660 TOURING,136,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,PANTHER 660 TRAIL,121,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,T660 TOURING/LE,136,1.0,2,,standard,Top Gun II
+2007,Arctic Cat,T660 TURBO/LE,121,1.25,2,,standard,Top Gun II
+2007,Arctic Cat,Z370/LX,121,0.75,2,,standard,Top Gun II
+2007,Arctic Cat,Z570/LX,121,0.85,2,,standard,Top Gun II
+2008,Arctic Cat,CROSSFIRE 1000,136,1.25,2,,standard,Top Gun II
+2008,Arctic Cat,CROSSFIRE 1000 Sno Pro,136,1.25,2,,standard,Top Gun II
+2008,Arctic Cat,CROSSFIRE 500,136,1.25,2,,standard,Top Gun II
+2008,Arctic Cat,CROSSFIRE 600,136,1.25,2,,standard,Top Gun II
+2008,Arctic Cat,CROSSFIRE 800,136,1.25,2,,standard,Top Gun II
+2008,Arctic Cat,CROSSFIRE 800 Sno Pro,136,1.25,2,,standard,Top Gun II
+2008,Arctic Cat,F1000,128,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,F1000 Sno Pro,128,1.25,2,,standard,Top Gun II
+2008,Arctic Cat,F5,128,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,F570,128,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,F6,128,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,F6 Sno Pro,128,1.25,2,,standard,Top Gun II
+2008,Arctic Cat,F8,128,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,F8 Sno Pro,128,1.25,2,,standard,Top Gun II
+2008,Arctic Cat,JAGUAR Z1,128,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,PANTHER 370,136,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,PANTHER 660,136,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,T 500,144,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,T 570,144,1.0,2,,standard,Top Gun II
+2008,Arctic Cat,TZ1/LXR,144,1.0,2,,standard,Top Gun II
+2009,Arctic Cat,CROSSFIRE 1000,141,1.25,1,,single-ply,Top Gun SP
+2009,Arctic Cat,CROSSFIRE 500,141,1.25,2,,standard,Top Gun II
+2009,Arctic Cat,CROSSFIRE 600,141,1.25,2,,standard,Top Gun II
+2009,Arctic Cat,CROSSFIRE 800,141,1.25,1,,single-ply,Top Gun SP
+2009,Arctic Cat,F1000 SNO PRO,128,1.25,2,,standard,Top Gun II
+2009,Arctic Cat,F5/LXR,128,1.0,2,,standard,Top Gun II
+2009,Arctic Cat,F570,128,1.0,2,,standard,Top Gun II
+2009,Arctic Cat,F6 SNO PRO,128,1.25,2,,standard,Top Gun II
+2009,Arctic Cat,F8 SNO PRO,128,1.25,2,,standard,Top Gun II
+2009,Arctic Cat,F8/LXR,128,1.0,2,,standard,Top Gun II
+2009,Arctic Cat,T 500,144,1.0,2,,standard,Top Gun II
+2009,Arctic Cat,T 570,144,1.0,2,,standard,Top Gun II
+2009,Arctic Cat,TZ1/LXR/TURBO,144,1.0,2,,standard,Top Gun II
+2009,Arctic Cat,Z1/LXR,128,1.0,2,,standard,Top Gun II
+2009,Arctic Cat,Z1/TURBO,128,1.0,2,,standard,Top Gun II
+2009,Arctic Cat,Z1/TURBO XLR,128,1.25,2,,standard,Top Gun II
+2010,Arctic Cat,BEARCAT 570,151,1.25,2,,standard,Top Gun II
+2010,Arctic Cat,BEARCAT 570 XT,156,1.25,2,,standard,Top Gun II
+2010,Arctic Cat,BEARCAT Z1XT,156,1.25,2,,standard,Top Gun II
+2010,Arctic Cat,CRF1000,128,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,CRF800,128,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,CROSSFIRE 6,141,1.25,2,,standard,Top Gun II
+2010,Arctic Cat,CROSSFIRE 8,141,1.25,1,,single-ply,Top Gun SP
+2010,Arctic Cat,CROSSFIRE 8 SNO PRO,141,1.5,1,,single-ply,Top Gun SP
+2010,Arctic Cat,F5/LXR,128,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,F570,128,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,F6 SNO PRO,128,1.25,2,,standard,Top Gun II
+2010,Arctic Cat,F8,128,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,F8 SNO PRO,128,1.25,2,,standard,Top Gun II
+2010,Arctic Cat,F8/LXR,128,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,SNO PRO 500,128,1.35,1,,single-ply,Top Gun SP
+2010,Arctic Cat,T 570,144,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,TZ1 LXR,144,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,TZ1 TURBO LXR,144,1.25,2,,standard,Top Gun II
+2010,Arctic Cat,Z1/LXR,128,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,Z1/TURBO,128,1.0,2,,standard,Top Gun II
+2010,Arctic Cat,Z1/TURBO EXT,141,1.25,2,,standard,Top Gun II
+2010,Arctic Cat,Z1/TURBO XLR/SNO PRO,128,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,BEARCAT 570,151,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,CRF1000,128,1.0,2,,standard,Top Gun II
+2011,Arctic Cat,CRF800,128,1.0,2,,standard,Top Gun II
+2011,Arctic Cat,CROSSFIRE 6,141,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,CROSSFIRE 8,141,1.25,1,,single-ply,Top Gun SP
+2011,Arctic Cat,CROSSFIRE 8 SNO PRO,141,1.5,1,,single-ply,Top Gun SP
+2011,Arctic Cat,F5/LXR,128,1.0,2,,standard,Top Gun II
+2011,Arctic Cat,F570,128,1.0,2,,standard,Top Gun II
+2011,Arctic Cat,F6 SNO PRO,128,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,F8 SNO PRO,128,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,F8/LTD,128,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,F8/LXR,128,1.0,2,,standard,Top Gun II
+2011,Arctic Cat,F8EXT,144,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,SNO PRO 500,128,1.0,2,,standard,Top Gun II
+2011,Arctic Cat,T 570,144,1.0,2,,standard,Top Gun II
+2011,Arctic Cat,TZ1,144,1.0,2,,standard,Top Gun II
+2011,Arctic Cat,TZ1 LXR,144,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,TZ1 TURBO LXR,144,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,Z1 SNO PRO,128,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,Z1/LXR,128,1.0,2,,standard,Top Gun II
+2011,Arctic Cat,Z1/TURBO EXT,144,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,Z1/TURBO LXR,128,1.25,2,,standard,Top Gun II
+2011,Arctic Cat,Z1/TURBO/SNO PRO/LTD,128,1.0,2,,standard,Top Gun II
+2012,Arctic Cat,BEARCAT 570,151,1.25,2,,standard,Top Gun II
+2012,Arctic Cat,BEARCAT 570XT,154,1.375,2,,standard,Top Gun II
+2012,Arctic Cat,BEARCAT Z1 XT/LIMITED,154,1.375,2,,standard,Top Gun II
+2012,Arctic Cat,F1100 50th SNO PRO/TURBO,128,1.25,2,,standard,Top Gun II
+2012,Arctic Cat,F1100 LXR,128,1.0,2,,standard,Top Gun II
+2012,Arctic Cat,F1100 TURBO LXR,128,1.25,2,,standard,Top Gun II
+2012,Arctic Cat,F5 LXR,128,1.0,2,,standard,Top Gun II
+2012,Arctic Cat,F570,128,1.0,2,,standard,Top Gun II
+2012,Arctic Cat,F6 SNO PRO,128,1.25,2,,standard,Top Gun II
+2012,Arctic Cat,F8 800 SNO PRO,128,1.25,2,,standard,Top Gun II
+2012,Arctic Cat,F800 LXR,128,1.0,2,,standard,Top Gun II
+2012,Arctic Cat,SNO PRO 500,128,1.0,2,,standard,Top Gun II
+2012,Arctic Cat,T 570,144,1.0,2,,standard,Top Gun II
+2012,Arctic Cat,TZ1,144,1.0,2,,standard,Top Gun II
+2012,Arctic Cat,TZ1 LXR,144,1.0,2,,standard,Top Gun II
+2012,Arctic Cat,TZ1 TURBO LXR,144,1.25,2,,standard,Top Gun II
+2012,Arctic Cat,XF1100 50th LIMITED/TURBO,141,1.5,1,,single-ply,Top Gun SP
+2012,Arctic Cat,XF1100 LXR/TURBO,141,1.25,1,,single-ply,Top Gun SP
+2012,Arctic Cat,XF1100 TURBO SNOPRO LIMITED/50th,141,1.5,1,,single-ply,Top Gun SP
+2012,Arctic Cat,XF800 LXR,141,1.25,1,,single-ply,Top Gun SP
+2012,Arctic Cat,XF800 SNO PRO,141,1.5,1,,single-ply,Top Gun SP
+2013,Arctic Cat,BEARCAT 570,151,1.25,2,,standard,Top Gun II
+2013,Arctic Cat,BEARCAT 570XT,154,1.375,2,,standard,Top Gun II
+2013,Arctic Cat,BEARCAT Z1 XT GS,156,1.25,2,,standard,Top Gun II
+2013,Arctic Cat,BEARCAT Z1 XT/LIMITED,154,1.375,2,,standard,Top Gun II
+2013,Arctic Cat,F1100 LXR,129,1.0,2,,standard,Top Gun II
+2013,Arctic Cat,F1100 SNO PRO TURBO/RR,129,1.25,2,,standard,Top Gun II
+2013,Arctic Cat,F1100 TURBO LXR,129,1.25,2,,standard,Top Gun II
+2013,Arctic Cat,F1100 TURBO SNO PRO/LIMITED/RR,129,1.25,2,,standard,Top Gun II
+2013,Arctic Cat,F5,128,1.0,2,,standard,Top Gun II
+2013,Arctic Cat,F570,128,1.0,2,,standard,Top Gun II
+2013,Arctic Cat,F800 LXR,129,1.0,2,,standard,Top Gun II
+2013,Arctic Cat,F800 SNO PRO/LIMITED/RR,129,1.25,2,,standard,Top Gun II
+2013,Arctic Cat,SNO PRO 500,128,1.0,2,,standard,Top Gun II
+2013,Arctic Cat,T 570,144,1.0,2,,standard,Top Gun II
+2013,Arctic Cat,TZ1,144,1.0,2,,standard,Top Gun II
+2013,Arctic Cat,TZ1 LXR,144,1.0,2,,standard,Top Gun II
+2013,Arctic Cat,TZ1 TURBO LXR,144,1.25,2,,standard,Top Gun II
+2013,Arctic Cat,XF 1100 TURBO CROSSTOUR,141,1.25,1,,single-ply,Top Gun SP
+2013,Arctic Cat,XF 800 CROSSTOUR,141,1.25,1,,single-ply,Top Gun SP
+2013,Arctic Cat,XF1100 CROSSTOUR,141,1.25,1,,single-ply,Top Gun SP
+2013,Arctic Cat,XF1100 LIMITED/SNO PRO,141,1.5,1,,single-ply,Top Gun SP
+2013,Arctic Cat,XF1100 LXR/TURBO LXR,141,1.25,1,,single-ply,Top Gun SP
+2013,Arctic Cat,XF1100 TURBO SNOPRO,141,1.5,1,,single-ply,Top Gun SP
+2013,Arctic Cat,XF1100 TURBO SNOPRO LTD,141,1.5,1,,single-ply,Top Gun SP
+2013,Arctic Cat,XF800 LXR,141,1.25,1,,single-ply,Top Gun SP
+2013,Arctic Cat,XF800 SNO PRO/LIMITED,141,1.5,1,,single-ply,Top Gun SP
+2014,Arctic Cat,BEARCAT 570,151,1.25,2,,standard,Top Gun II
+2014,Arctic Cat,BEARCAT 570XT,154,1.375,2,,standard,Top Gun II
+2014,Arctic Cat,BEARCAT Z1 XT/LIMITED,154,1.375,1,,single-ply,Top Gun SP
+2014,Arctic Cat,F5/570,128,1.0,2,,standard,Top Gun II
+2014,Arctic Cat,SNO PRO 500,128,1.25,2,,standard,Top Gun II
+2014,Arctic Cat,T 570,144,1.0,2,,standard,Top Gun II
+2014,Arctic Cat,TZ1,144,1.0,2,,standard,Top Gun II
+2014,Arctic Cat,TZ1 LXR,144,1.0,2,,standard,Top Gun II
+2014,Arctic Cat,TZ1 TURBO LXR,144,1.25,2,,standard,Top Gun II
+2014,Arctic Cat,XF7000 CC SNO PRO,141,1.6,2,,standard,Top Gun II
+2014,Arctic Cat,XF7000 CROSSTOUR,141,1.352,2,,standard,Top Gun II
+2014,Arctic Cat,XF7000 XR/SNO PRO/LTD,141,1.6,2,,standard,Top Gun II
+2014,Arctic Cat,XF8000 CC SNO PRO,141,1.6,2,,standard,Top Gun II
+2014,Arctic Cat,XF8000 CROSSTOUR,141,1.352,2,,standard,Top Gun II
+2014,Arctic Cat,ZR5000 LXR,129,1.0,2,,standard,Top Gun II
+2014,Arctic Cat,ZR6000 EL TIGRE/ES,129,1.25,2,,standard,Top Gun II
+2014,Arctic Cat,ZR7000 LXR/SNO PRO/LTD,129,1.25,2,,standard,Top Gun II
+2014,Arctic Cat,ZR8000 LXR/SNO PRO/LTD/RR,129,1.25,2,,standard,Top Gun II
+2014,Arctic Cat,ZR9000 LXR/SNO PRO/LTD/RR,129,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,Bearcat 2000 LT,151,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,Bearcat 2000 XT / XTE,154,1.375,2,,standard,Top Gun II
+2015,Arctic Cat,Bearcat 5000 XT / XT LTD,154,1.375,2,,standard,Top Gun II
+2015,Arctic Cat,Bearcat 5000 XT GS,154,1.375,2,,standard,Top Gun II
+2015,Arctic Cat,Lynx 2000,128,1.0,2,,standard,Top Gun II
+2015,Arctic Cat,Lynx 2000 LT,144,1.0,2,,standard,Top Gun II
+2015,Arctic Cat,Pantera 7000 / Ltd,146,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,XF 6000 Cross Country,141,1.6,1,,single-ply,Top Gun SP
+2015,Arctic Cat,XF 6000 Cross Tour,141,1.352,1,,single-ply,Top Gun SP
+2015,Arctic Cat,XF 6000 LXR / Sno Pro / Ltd,137,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,XF 7000 Cross Country,141,1.6,1,,single-ply,Top Gun SP
+2015,Arctic Cat,XF 7000 Cross Tour,141,1.352,1,,single-ply,Top Gun SP
+2015,Arctic Cat,XF 7000 LXR / Sno Pro / Ltd,137,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,XF 8000 CrossCountry/LTD,141,1.6,1,,single-ply,Top Gun SP
+2015,Arctic Cat,XF 8000 Crosstour,141,1.352,1,,single-ply,Top Gun SP
+2015,Arctic Cat,XF 8000 LXR/SnoPro/LTD,137,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,XF 9000 Cross Country / LTD,141,1.6,1,,single-ply,Top Gun SP
+2015,Arctic Cat,XF 9000 Cross Tour,141,1.352,1,,single-ply,Top Gun SP
+2015,Arctic Cat,XF 9000 LXR/ Sno Pro / Ltd,137,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,ZR 4000 LXR,129,1.0,2,,standard,Top Gun II
+2015,Arctic Cat,ZR 4000 RR,129,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,ZR 5000 LXR,129,1.0,2,,standard,Top Gun II
+2015,Arctic Cat,ZR 6000 ALL,129,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,ZR 7000 ALL,129,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,ZR 8000 ALL,129,1.25,2,,standard,Top Gun II
+2015,Arctic Cat,ZR 9000 ALL,129,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,Bearcat 2000 LT,151,1.25,1,,single-ply,Top Gun SP
+2016,Arctic Cat,Bearcat 2000 XT / XTE,154,1.375,1,,single-ply,Top Gun SP
+2016,Arctic Cat,Bearcat 3000 LT,146,1.352,2,,standard,Top Gun II
+2016,Arctic Cat,Bearcat 7000 XT,154,1.375,1,,single-ply,Top Gun SP
+2016,Arctic Cat,Bearcat 7000 XT GS,154,1.375,1,,single-ply,Top Gun SP
+2016,Arctic Cat,Lynx 2000,129,1.0,2,,standard,Top Gun II
+2016,Arctic Cat,Lynx 2000 LT,144,1.0,2,,standard,Top Gun II
+2016,Arctic Cat,Pantera 3000,146,1.0,2,,standard,Top Gun II
+2016,Arctic Cat,Pantera 7000 / Ltd,146,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,Pantera 7000 XT Ltd,154,1.375,2,,standard,Top Gun II
+2016,Arctic Cat,XF 6000 Crosstrek,137,1.5,1,,single-ply,Top Gun SP
+2016,Arctic Cat,XF 7000 Crosstour,146,1.25,1,,single-ply,Top Gun SP
+2016,Arctic Cat,XF 7000 Crosstrek,137,1.5,1,,single-ply,Top Gun SP
+2016,Arctic Cat,XF 8000 Crosstrek,137,1.5,1,,single-ply,Top Gun SP
+2016,Arctic Cat,XF 9000 Crosstrek,137,1.5,1,,single-ply,Top Gun SP
+2016,Arctic Cat,ZR 4000 LXR,129,1.0,2,,standard,Top Gun II
+2016,Arctic Cat,ZR 4000 RR,129,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,ZR 5000 LXR,129,1.0,2,,standard,Top Gun II
+2016,Arctic Cat,"ZR 6000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,"ZR 6000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,"ZR 7000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,"ZR 7000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,"ZR 8000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,"ZR 8000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,"ZR 9000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2016,Arctic Cat,"ZR 9000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,Bearcat 2000 LT ES,151,1.25,1,,single-ply,Top Gun SP
+2017,Arctic Cat,Bearcat 2000 XT ES,154,1.375,1,,single-ply,Top Gun SP
+2017,Arctic Cat,Bearcat 3000 LT,146,1.375,2,,standard,Top Gun II
+2017,Arctic Cat,Bearcat 7000 XT,154,1.375,1,,single-ply,Top Gun SP
+2017,Arctic Cat,Bearcat 7000 XT GS,154,1.375,1,,single-ply,Top Gun SP
+2017,Arctic Cat,Lynx 2000 ES,129,1.0,2,,standard,Top Gun II
+2017,Arctic Cat,Lynx 2000 LT ES,144,1.0,2,,standard,Top Gun II
+2017,Arctic Cat,Pantera 3000,146,1.0,2,,standard,Top Gun II
+2017,Arctic Cat,Pantera 7000 Ltd,146,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,Pantera 7000 XT Ltd,154,1.375,2,,standard,Top Gun II
+2017,Arctic Cat,XF 6000 Crosstrek ES,137,1.6,2,,standard,Top Gun II
+2017,Arctic Cat,XF 7000 Crosstour,146,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,XF 7000 Crosstrek,137,1.6,2,,standard,Top Gun II
+2017,Arctic Cat,XF 8000 Crosstrek ES,137,1.6,2,,standard,Top Gun II
+2017,Arctic Cat,XF 9000 Crosstrek,137,1.6,2,,standard,Top Gun II
+2017,Arctic Cat,ZR 3000/4000 LXR,129,1.0,2,,standard,Top Gun II
+2017,Arctic Cat,ZR 4000 Sno Pro,129,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,ZR 5000 LXR,137,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,"ZR 6000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,"ZR 6000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,"ZR 7000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,"ZR 7000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,"ZR 8000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,"ZR 8000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,"ZR 9000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2017,Arctic Cat,"ZR 9000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2018,Arctic Cat,Bearcat 2000 LT ES,151,1.25,1,,single-ply,Top Gun SP
+2018,Arctic Cat,Bearcat 7000 XT / GS,154,1.6,1,,single-ply,Top Gun SP
+2018,Arctic Cat,Bearcat XT,156,1.5,1,,single-ply,Top Gun SP
+2018,Arctic Cat,Lynx 2000 ES,129,1.0,2,,standard,Top Gun II
+2018,Arctic Cat,Lynx 2000 LT ES,144,1.0,2,,standard,Top Gun II
+2018,Arctic Cat,Norseman 3000,154,1.6,2,,standard,Top Gun II
+2018,Arctic Cat,Norseman 6000,154,1.6,2,,standard,Top Gun II
+2018,Arctic Cat,Pantera 3000,146,1.0,2,,standard,Top Gun II
+2018,Arctic Cat,Pantera 6000,146,1.352,2,,standard,Top Gun II
+2018,Arctic Cat,Pantera 7000 / LTD,146,1.352,2,,standard,Top Gun II
+2018,Arctic Cat,Pantera 7000 XT Ltd,154,1.375,1,,single-ply,Top Gun SP
+2018,Arctic Cat,XF 6000 Crosstour ES,146,1.352,2,,standard,Top Gun II
+2018,Arctic Cat,XF 6000 Crosstrek ES,137,1.6,2,,standard,Top Gun II
+2018,Arctic Cat,XF 7000 Crosstrek,137,1.6,2,,standard,Top Gun II
+2018,Arctic Cat,XF 8000 Crosstrek ES,137,1.6,2,,standard,Top Gun II
+2018,Arctic Cat,XF 9000 Crosstour,146,1.352,2,,standard,Top Gun II
+2018,Arctic Cat,XF 9000 Crosstrek,137,1.6,2,,standard,Top Gun II
+2018,Arctic Cat,ZR 3000,129,1.0,2,,standard,Top Gun II
+2018,Arctic Cat,"ZR 6000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2018,Arctic Cat,"ZR 6000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2018,Arctic Cat,"ZR 7000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2018,Arctic Cat,"ZR 7000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2018,Arctic Cat,"ZR 8000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2018,Arctic Cat,"ZR 8000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2018,Arctic Cat,"ZR 9000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2018,Arctic Cat,"ZR 9000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,Bearcat 7000 XT,154,1.6,1,,single-ply,Top Gun SP
+2019,Arctic Cat,Bearcat XT,156,1.5,1,,single-ply,Top Gun SP
+2019,Arctic Cat,Lynx 2000 ES,129,1.0,2,,standard,Top Gun II
+2019,Arctic Cat,Lynx 2000 LT ES,144,1.0,2,,standard,Top Gun II
+2019,Arctic Cat,Norseman 3000 / 6000,154,1.6,2,,standard,Top Gun II
+2019,Arctic Cat,Pantera 3000,146,1.0,2,,standard,Top Gun II
+2019,Arctic Cat,Pantera 6000 ES,146,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,Pantera 7000 / LTD,146,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,Pantera 7000 XT Ltd,154,1.375,1,,single-ply,Top Gun SP
+2019,Arctic Cat,ZR 3000,129,1.0,2,,standard,Top Gun II
+2019,Arctic Cat,"ZR 6000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,"ZR 6000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,ZR 7000 / LTD,137,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,"ZR 8000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,"ZR 8000 ALL 137""",137,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,"ZR 9000 ALL 129""",129,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,"ZR 9000 Limited / SnoPro / RR 137""",137,1.25,2,,standard,Top Gun II
+2019,Arctic Cat,ZR 9000 Thundercat,137,1.0,2,,standard,Top Gun II
+2020,Arctic Cat,Bearcat 2000 XT,154,1.375,1,,single-ply,Top Gun SP
+2020,Arctic Cat,Lynx 2000 ES,128,1.0,2,,standard,Top Gun II
+2020,Arctic Cat,Lynx 2000 LT ES,144,1.0,2,,standard,Top Gun II
+2020,Arctic Cat,RIOT 6000,146,1.6,2,,standard,Top Gun II
+2020,Arctic Cat,RIOT 8000,146,1.352,2,,standard,Top Gun II
+2020,Arctic Cat,RIOT 8000,146,1.6,2,,standard,Top Gun II
+2020,Arctic Cat,ZR 6000 LTD,137,1.25,2,,standard,Top Gun II
+2020,Arctic Cat,ZR 6000 R XC,137,1.25,2,,standard,Top Gun II
+2020,Arctic Cat,ZR 6000 SNO PRO,137,1.0,2,,standard,Top Gun II
+2020,Arctic Cat,ZR 8000 LTD,137,1.25,2,,standard,Top Gun II
+2020,Arctic Cat,ZR 8000 RR,137,1.25,2,,standard,Top Gun II
+2020,Arctic Cat,ZR 8000 SNO PRO,137,1.0,2,,standard,Top Gun II
+2020,Arctic Cat,ZR 9000 THUNDERCAT,137,1.0,2,,standard,Top Gun II
+2021,Arctic Cat,BLAST LT 4000,146,1.6,2,,standard,Top Gun II
+2021,Arctic Cat,BLAST ZR 4000,137,1.0,1,,single-ply,Top Gun SP
+2021,Arctic Cat,RIOT 6000,146,1.6,2,,standard,Top Gun II
+2021,Arctic Cat,RIOT 8000,146,1.352,2,,standard,Top Gun II
+2021,Arctic Cat,RIOT 8000,146,1.6,2,,standard,Top Gun II
+2021,Arctic Cat,ZR 6000 LIMITED,137,1.25,1,,single-ply,Top Gun SP
+2021,Arctic Cat,ZR 6000 R XC,137,1.25,1,,single-ply,Top Gun SP
+2021,Arctic Cat,ZR 8000 LIMITED,137,1.25,2,,standard,Top Gun II
+2021,Arctic Cat,ZR 8000 RR,137,1.25,2,,standard,Top Gun II
+2021,Arctic Cat,ZR 9000 THUNDERCAT,137,1.25,2,,standard,Top Gun II
+2022,Arctic Cat,Blast LT,146,1.6,1,,single-ply,Top Gun SP
+2022,Arctic Cat,Blast XR,146,1.6,1,,single-ply,Top Gun SP
+2022,Arctic Cat,Blast XR Touring,146,1.25,1,,single-ply,Top Gun SP
+2022,Arctic Cat,Blast ZR,137,1.0,1,,single-ply,Top Gun SP
+2022,Arctic Cat,Riot 6000,146,1.352,2,,standard,Top Gun II
+2022,Arctic Cat,Riot 6000,146,1.6,2,,standard,Top Gun II
+2022,Arctic Cat,Riot 8000,146,1.352,2,,standard,Top Gun II
+2022,Arctic Cat,Riot 8000,146,1.6,2,,standard,Top Gun II
+2022,Arctic Cat,ZR 6000,137,1.25,2,,standard,Top Gun II
+2022,Arctic Cat,ZR 6000 RR,137,1.25,2,,standard,Top Gun II
+2022,Arctic Cat,ZR 8000,137,1.25,2,,standard,Top Gun II
+2022,Arctic Cat,ZR 8000 RR,137,1.25,2,,standard,Top Gun II
+2022,Arctic Cat,ZR 9000 Thundercat,137,1.25,2,,standard,Top Gun II
+2023,Arctic Cat,Blast LT,146,1.6,1,,single-ply,Top Gun SP
+2023,Arctic Cat,Blast XR,146,1.6,1,,single-ply,Top Gun SP
+2023,Arctic Cat,Blast XR Touring,146,1.25,1,,single-ply,Top Gun SP
+2023,Arctic Cat,Blast ZR,137,1.0,1,,single-ply,Top Gun SP
+2023,Arctic Cat,Riot 8000,146,1.6,2,,standard,Top Gun II
+2023,Arctic Cat,Riot 9000,146,1.6,2,,standard,Top Gun II
+2023,Arctic Cat,ZR 6000,137,1.25,2,,standard,Top Gun II
+2023,Arctic Cat,ZR 6000 R-XC,129,1.25,2,,standard,Top Gun II
+2023,Arctic Cat,ZR 8000,137,1.25,2,,standard,Top Gun II
+2023,Arctic Cat,ZR 9000 Thundercat,137,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,Blast LT,146,1.6,2,,standard,Top Gun II
+2024,Arctic Cat,Blast XR,146,1.6,2,,standard,Top Gun II
+2024,Arctic Cat,Blast XR Touring,146,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,Blast ZR,137,1.0,1,,single-ply,Top Gun SP
+2024,Arctic Cat,Pantera 7000,146,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,Riot 600,146,1.6,2,,standard,Top Gun II
+2024,Arctic Cat,Riot 600,146,1.75,2,,standard,Top Gun II
+2024,Arctic Cat,Riot 600 ATAC,146,1.6,2,,standard,Top Gun II
+2024,Arctic Cat,Riot 600 ATAC,146,1.75,2,,standard,Top Gun II
+2024,Arctic Cat,Riot 8000,146,1.6,2,,standard,Top Gun II
+2024,Arctic Cat,Riot 8000 ATAC,146,1.6,2,,standard,Top Gun II
+2024,Arctic Cat,Riot 9000,146,1.6,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 600 -129,129,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 600 -137,137,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 600 ATAC -129,129,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 600 ATAC -137,137,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 600 R-XC,137,1.352,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 7000,137,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 7000 ATAC,137,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 8000,137,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 8000 ATAC,137,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 8000 RR,137,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 9000 RR,137,1.25,2,,standard,Top Gun II
+2024,Arctic Cat,ZR 9000 Thundercat,137,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,Norseman 400,146,1.6,2,,standard,Top Gun II
+2025,Arctic Cat,Pantera 7000,146,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 400,146,1.6,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 400 Touring,146,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 600,146,1.35,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 600,146,1.75,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 600 ATAC,146,1.35,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 600 ATAC,146,1.75,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 600 SNO PRO,146,1.35,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 600 SNO PRO,146,1.75,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 858,146,1.35,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 858,146,1.75,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 858 ATAC,146,1.35,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 858 ATAC,146,1.75,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 858 SNO PRO,146,1.35,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 858 SNO PRO,146,1.75,2,,standard,Top Gun II
+2025,Arctic Cat,Riot 9000,146,1.352,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 400,121,1.0,1,,single-ply,Top Gun SP
+2025,Arctic Cat,ZR 600 -129,129,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 600 -137,137,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 600 ATAC -129,129,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 600 ATAC -137,137,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 600 R-XC,137,1.352,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 600 SNO PRO -129,129,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 600 SNO PRO -137,137,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 7000,137,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 858 - 129,129,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 858 - 137,137,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 858 ATAC - 129,129,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 858 ATAC - 137,137,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 858 R-XC,137,1.352,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 858 SNO PRO - 129,129,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 858 SNO PRO - 137,137,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 9000 RR,137,1.25,2,,standard,Top Gun II
+2025,Arctic Cat,ZR 9000 Thundercat,137,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,EXT Special 858 ATAC,137,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,Norseman 400,146,1.6,2,,standard,Top Gun II
+2026,Arctic Cat,Pantera 7000,146,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,Pantera 9000,146,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,Riot 400,146,1.6,2,,standard,Top Gun II
+2026,Arctic Cat,Riot 400 Touring,146,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,Riot 600,146,1.75,2,,standard,Top Gun II
+2026,Arctic Cat,Riot 858 ATAC,146,1.75,2,,standard,Top Gun II
+2026,Arctic Cat,Riot 858 SNO PRO,146,1.75,2,,standard,Top Gun II
+2026,Arctic Cat,Riot 9000 ATAC,146,1.352,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 400,121,1.0,1,,single-ply,Top Gun SP
+2026,Arctic Cat,ZR 600 ATAC -137,137,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 600 R-XC,137,1.352,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 600 SNO PRO -129,129,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 600 SNO PRO -137,137,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 7000,137,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 858 ATAC - 137,137,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 858 R-XC,137,1.352,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 858 SNO PRO - 129,129,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 858 SNO PRO - 137,137,1.25,2,,standard,Top Gun II
+2026,Arctic Cat,ZR 9000 Thundercat,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,Bearcat 400,146,1.6,2,,standard,Top Gun II
+2027,Arctic Cat,Bearcat 600 LT,154,1.6,2,,standard,Top Gun II
+2027,Arctic Cat,Bearcat 858 LT,154,1.6,2,,standard,Top Gun II
+2027,Arctic Cat,El Tigre 600,137,1.3,2,,standard,Top Gun II
+2027,Arctic Cat,El Tigre 858 - 137,137,1.3,2,,standard,Top Gun II
+2027,Arctic Cat,El Tigre 858 - 146,146,1.3,2,,standard,Top Gun II
+2027,Arctic Cat,Jag 400,129,1.0,1,,single-ply,Top Gun SP
+2027,Arctic Cat,Jag 400 Sno Pro,129,1.25,1,,single-ply,Top Gun SP
+2027,Arctic Cat,Jag 400 Sno Pro SG,129,1.25,1,,single-ply,Top Gun SP
+2027,Arctic Cat,Pantera 400,146,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,Pantera 7000,146,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,Pantera 9000,146,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,Thundercat,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,Thundercat 146,146,1.352,2,,standard,Top Gun II
+2027,Arctic Cat,XF 400,146,1.6,2,,standard,Top Gun II
+2027,Arctic Cat,XF 600 Sno Pro,146,1.75,2,,standard,Top Gun II
+2027,Arctic Cat,XF 858,146,1.75,2,,standard,Top Gun II
+2027,Arctic Cat,XF 858 Sno Pro,146,1.75,2,,standard,Top Gun II
+2027,Arctic Cat,XF 858 Sno Pro SG,146,1.75,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 600 - 129,129,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 600 - 137,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 600 EPS - 129,129,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 600 EPS - 137,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 600 R-XC EPS,137,1.352,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 600 Sno Pro - 137,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 600 Sno Pro -129,129,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 600 Sno Pro EPS,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 600 Sno Pro EPS SG,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 7000,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 EPS,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 R-XC EPS,137,1.352,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 Sno Pro -129,129,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 Sno Pro -137,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 Sno Pro EPS -129,129,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 Sno Pro EPS -137,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 Sno Pro EPS SG -129,129,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 Sno Pro EPS SG -137,137,1.25,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 White Tiger -137,137,1.3,2,,standard,Top Gun II
+2027,Arctic Cat,ZR 858 White Tiger -146,146,1.3,2,,standard,Top Gun II
+2022,Lynx,Rave RE,137,1.5,1,,single-ply,Top Gun SP
+2023,Lynx,Rave RE,137,1.5,1,,single-ply,Top Gun SP
+2024,Lynx,Rave RE,137,1.25,1,,single-ply,Top Gun SP
+2024,Lynx,Xterrain RE - 900 Turbo R,146,1.6,1,,single-ply,Top Gun SP
+2025,Lynx,Rave GLS,137,1.5,1,,single-ply,Top Gun SP
+2025,Lynx,Rave RE - 600,137,1.5,1,,single-ply,Top Gun SP
+2025,Lynx,Rave RE - 850,137,1.5,1,,single-ply,Top Gun SP
+2025,Lynx,Xterrain RE - 900 Turbo R,146,1.6,1,,single-ply,Top Gun SP
+2026,Lynx,Rave RE - 600,137,1.5,1,,single-ply,Top Gun SP
+2026,Lynx,Rave RE - 850,137,1.5,1,,single-ply,Top Gun SP
+2026,Lynx,Rave RE - 850 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2026,Lynx,Xterrain RE - 900 Turbo R,146,1.6,1,,single-ply,Top Gun SP
+2027,Lynx,Rave RE - 600,137,1.5,1,,single-ply,Top Gun SP
+2027,Lynx,Rave RE - 850,137,1.5,1,,single-ply,Top Gun SP
+2027,Lynx,Rave RE - 850 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2027,Lynx,Xterrain RE - 900 Turbo R,146,1.5,1,,single-ply,Top Gun SP
+2001,Polaris,340 TOURING,133,1.0,2,,standard,Top Gun II
+2001,Polaris,500 CLASSIC,121,0.82,2,,standard,Top Gun II
+2001,Polaris,500 XC,121,0.82,2,,standard,Top Gun II
+2001,Polaris,500 XC SP,121,0.91,2,,standard,Top Gun II
+2001,Polaris,600 CLASSIC,121,1.0,2,,standard,Top Gun II
+2001,Polaris,600 XC SP,121,0.91,2,,standard,Top Gun II
+2001,Polaris,700 CLASSIC,121,1.0,2,,standard,Top Gun II
+2001,Polaris,700 XC SP,121,0.91,2,,standard,Top Gun II
+2001,Polaris,800 LE,121,0.91,2,,standard,Top Gun II
+2001,Polaris,800 XC SP,121,0.91,2,,standard,Top Gun II
+2001,Polaris,800 XCR,121,0.91,2,,standard,Top Gun II
+2001,Polaris,CLASSIC 500 TOURING,133,0.82,2,,standard,Top Gun II
+2001,Polaris,CLASSIC 600 TOURING,133,0.82,2,,standard,Top Gun II
+2001,Polaris,INDY 340 DLX,121,0.66,2,,standard,Top Gun II
+2001,Polaris,INDY 500,121,0.82,2,,standard,Top Gun II
+2001,Polaris,INDY SUPER SPORT,121,0.82,2,,standard,Top Gun II
+2001,Polaris,INDY XCF SP,121,0.82,2,,standard,Top Gun II
+2001,Polaris,SPORT TOURING,133,1.0,2,,standard,Top Gun II
+2001,Polaris,SPORT TOURING ES,136,1.0,2,,standard,Top Gun II
+2002,Polaris,340 TOURING,133,1.0,2,,standard,Top Gun II
+2002,Polaris,500 CLASSIC,121,0.82,2,,standard,Top Gun II
+2002,Polaris,500 XC,121,0.82,2,,standard,Top Gun II
+2002,Polaris,500 XC SP,121,0.91,2,,standard,Top Gun II
+2002,Polaris,550 CLASSIC,121,0.82,2,,standard,Top Gun II
+2002,Polaris,600 CLASSIC,121,1.0,2,,standard,Top Gun II
+2002,Polaris,600 XC SP,121,0.91,2,,standard,Top Gun II
+2002,Polaris,700 CLASSIC,121,1.0,2,,standard,Top Gun II
+2002,Polaris,700 XC SP,121,1.0,2,,standard,Top Gun II
+2002,Polaris,800 XC SP,121,1.0,2,,standard,Top Gun II
+2002,Polaris,800 XCR,121,0.91,2,,standard,Top Gun II
+2002,Polaris,CLASSIC 500 TOURING,133,0.82,2,,standard,Top Gun II
+2002,Polaris,CLASSIC 600 TOURING,133,0.82,2,,standard,Top Gun II
+2002,Polaris,INDY 340 DLX,121,0.66,2,,standard,Top Gun II
+2002,Polaris,INDY 500,121,0.82,2,,standard,Top Gun II
+2002,Polaris,INDY SUPER SPORT,121,0.82,2,,standard,Top Gun II
+2002,Polaris,INDY XCF SP,121,0.82,2,,standard,Top Gun II
+2002,Polaris,SPORT TOURING,133,1.0,2,,standard,Top Gun II
+2002,Polaris,TRAIL TOURING,136,0.82,2,,standard,Top Gun II
+2003,Polaris,340 CLASSIC FAN,121,0.82,2,,standard,Top Gun II
+2003,Polaris,340 TOURING,133,1.0,2,,standard,Top Gun II
+2003,Polaris,440 PROX FAN,121,1.0,2,,standard,Top Gun II
+2003,Polaris,500 CLASSIC,121,0.91,2,,standard,Top Gun II
+2003,Polaris,500 CLASSIC FAN,121,0.82,2,,standard,Top Gun II
+2003,Polaris,500 XC,121,0.82,2,,standard,Top Gun II
+2003,Polaris,500 XC SP,121,0.91,2,,standard,Top Gun II
+2003,Polaris,600 CLASSIC,121,1.0,2,,standard,Top Gun II
+2003,Polaris,600 PRO X,121,1.0,2,,standard,Top Gun II
+2003,Polaris,600 XC SP,121,0.91,2,,standard,Top Gun II
+2003,Polaris,700 CLASSIC,121,1.0,2,,standard,Top Gun II
+2003,Polaris,700 PRO X,121,1.0,2,,standard,Top Gun II
+2003,Polaris,700 XC SP,121,1.0,2,,standard,Top Gun II
+2003,Polaris,800 PRO X,121,1.0,2,,standard,Top Gun II
+2003,Polaris,800 XC SP,121,1.0,2,,standard,Top Gun II
+2003,Polaris,800 XCR,121,0.91,2,,standard,Top Gun II
+2003,Polaris,CLASSIC 500 TOURING,133,0.82,2,,standard,Top Gun II
+2003,Polaris,CLASSIC 600 TOURING,133,0.82,2,,standard,Top Gun II
+2003,Polaris,CLASSIC 700 TOURING,136,1.0,2,,standard,Top Gun II
+2003,Polaris,FRONTIER CLASSIC,121,1.0,2,,standard,Top Gun II
+2003,Polaris,FRONTIER TOURING,136,1.0,2,,standard,Top Gun II
+2003,Polaris,INDY 340,121,0.82,2,,standard,Top Gun II
+2003,Polaris,INDY 500,121,0.82,2,,standard,Top Gun II
+2003,Polaris,SPORT TOURING,136,1.0,2,,standard,Top Gun II
+2003,Polaris,SUPER SPORT,121,0.82,2,,standard,Top Gun II
+2003,Polaris,TRAIL TOURING,133,1.0,2,,standard,Top Gun II
+2004,Polaris,340 CLASSIC FAN,121,0.82,2,,standard,Top Gun II
+2004,Polaris,340 TOURING,136,1.0,2,,standard,Top Gun II
+2004,Polaris,500 CLASSIC,121,0.91,2,,standard,Top Gun II
+2004,Polaris,500 CLASSIC FAN,121,0.82,2,,standard,Top Gun II
+2004,Polaris,500 XC,121,0.82,2,,standard,Top Gun II
+2004,Polaris,500 XC SP,121,0.91,2,,standard,Top Gun II
+2004,Polaris,550 PROX FAN,121,0.82,2,,standard,Top Gun II
+2004,Polaris,600 CLASSIC,121,1.0,2,,standard,Top Gun II
+2004,Polaris,600 EDGE TOURING,136,1.0,2,,standard,Top Gun II
+2004,Polaris,600 PRO X,121,1.0,2,,standard,Top Gun II
+2004,Polaris,600 PRO X2,121,1.25,2,,standard,Top Gun II
+2004,Polaris,600 XC SP,121,0.91,2,,standard,Top Gun II
+2004,Polaris,700 CLASSIC,121,1.0,2,,standard,Top Gun II
+2004,Polaris,700 EDGE TOURING,136,1.0,2,,standard,Top Gun II
+2004,Polaris,700 PRO X,121,1.0,2,,standard,Top Gun II
+2004,Polaris,700 PRO X2,121,1.25,2,,standard,Top Gun II
+2004,Polaris,700 XC SP,121,1.0,2,,standard,Top Gun II
+2004,Polaris,800 CLASSIC,121,1.0,2,,standard,Top Gun II
+2004,Polaris,800 EDGE TOURING,136,1.0,2,,standard,Top Gun II
+2004,Polaris,800 PRO X,121,1.0,2,,standard,Top Gun II
+2004,Polaris,800 PRO X2,121,1.25,2,,standard,Top Gun II
+2004,Polaris,800 PRO XR,121,1.375,2,,standard,Top Gun II
+2004,Polaris,800 XC SP,121,1.0,2,,standard,Top Gun II
+2004,Polaris,800 XCR,121,0.91,2,,standard,Top Gun II
+2004,Polaris,FRONTIER CLASSIC,121,1.0,2,,standard,Top Gun II
+2004,Polaris,FRONTIER TOURING,136,1.0,2,,standard,Top Gun II
+2004,Polaris,INDY 340,121,0.82,2,,standard,Top Gun II
+2004,Polaris,INDY 500,121,0.82,2,,standard,Top Gun II
+2004,Polaris,SPORT TOURING,136,1.0,2,,standard,Top Gun II
+2004,Polaris,SUPER SPORT,121,0.82,2,,standard,Top Gun II
+2004,Polaris,TRAIL TOURING,136,1.0,2,,standard,Top Gun II
+2005,Polaris,340 CLASSIC FAN,121,0.82,2,,standard,Top Gun II
+2005,Polaris,340 TOURING,136,1.0,2,,standard,Top Gun II
+2005,Polaris,500 CLASSIC,121,1.0,2,,standard,Top Gun II
+2005,Polaris,500 CLASSIC FAN,121,0.82,2,,standard,Top Gun II
+2005,Polaris,500 XC SP,121,0.91,2,,standard,Top Gun II
+2005,Polaris,600 CLASSIC,121,1.0,2,,standard,Top Gun II
+2005,Polaris,600 EDGE TOURING/AN,136,1.0,2,,standard,Top Gun II
+2005,Polaris,600 SWITCHBACK,144,1.25,2,,standard,Top Gun II
+2005,Polaris,600 XC SP,121,0.91,2,,standard,Top Gun II
+2005,Polaris,600 XC SP AN,121,1.25,2,,standard,Top Gun II
+2005,Polaris,800 EDGE TOURING,136,1.0,2,,standard,Top Gun II
+2005,Polaris,800 SWITCHBACK,144,1.25,2,,standard,Top Gun II
+2005,Polaris,800 XC SP,121,1.0,2,,standard,Top Gun II
+2005,Polaris,FRONTIER TOURING,136,1.0,2,,standard,Top Gun II
+2005,Polaris,FUSION 900,121,1.25,2,,standard,Top Gun II
+2005,Polaris,INDY 500,121,0.82,2,,standard,Top Gun II
+2005,Polaris,SUPER SPORT,121,0.82,2,,standard,Top Gun II
+2005,Polaris,TRAIL TOURING/DELUXE,136,1.0,2,,standard,Top Gun II
+2006,Polaris,340 CLASSIC,121,0.82,2,,standard,Top Gun II
+2006,Polaris,340 TOURING,136,1.0,2,,standard,Top Gun II
+2006,Polaris,500 CLASSIC,121,1.0,2,,standard,Top Gun II
+2006,Polaris,500 XC SP,121,0.91,2,,standard,Top Gun II
+2006,Polaris,550 CLASSIC,121,0.82,2,,standard,Top Gun II
+2006,Polaris,600 CLASSIC,121,1.0,2,,standard,Top Gun II
+2006,Polaris,600 TOURING,136,1.0,2,,standard,Top Gun II
+2006,Polaris,700 CLASSIC,128,1.25,2,,standard,Top Gun II
+2006,Polaris,700 TOURING,136,1.0,2,,standard,Top Gun II
+2006,Polaris,CLASSIC TURBO,128,1.25,2,,standard,Top Gun II
+2006,Polaris,DRAGON,121,1.25,2,,standard,Top Gun II
+2006,Polaris,FUSION 600 HO,121,1.0,2,,standard,Top Gun II
+2006,Polaris,FUSION 700,121,1.25,2,,standard,Top Gun II
+2006,Polaris,FUSION 900,121,1.25,2,,standard,Top Gun II
+2006,Polaris,INDY 500,121,0.82,2,,standard,Top Gun II
+2006,Polaris,SUPER SPORT,121,0.82,2,,standard,Top Gun II
+2006,Polaris,SUPER SPORT/MIO,121,1.0,2,,standard,Top Gun II
+2006,Polaris,SWITCHBACK 600,144,1.25,2,,standard,Top Gun II
+2006,Polaris,SWITCHBACK 900,144,1.25,2,,standard,Top Gun II
+2006,Polaris,SWITCHBACK TURBO,144,1.25,2,,standard,Top Gun II
+2006,Polaris,TOURING FS/FST,136,1.0,2,,standard,Top Gun II
+2006,Polaris,TRAIL TOURING/DLX,136,1.0,2,,standard,Top Gun II
+2007,Polaris,340 LX,121,0.66,2,,standard,Top Gun II
+2007,Polaris,340 TOURING,136,1.0,2,,standard,Top Gun II
+2007,Polaris,500 XC SP,121,0.91,2,,standard,Top Gun II
+2007,Polaris,550 LX,121,0.82,2,,standard,Top Gun II
+2007,Polaris,DRAGON,121,1.25,2,,standard,Top Gun II
+2007,Polaris,FST,121,1.25,2,,standard,Top Gun II
+2007,Polaris,FST CRUISER,136,1.0,2,,standard,Top Gun II
+2007,Polaris,FST LX,128,1.0,2,,standard,Top Gun II
+2007,Polaris,FST TOURING,136,1.0,2,,standard,Top Gun II
+2007,Polaris,IQ 600 HO/CFI,121,1.0,2,,standard,Top Gun II
+2007,Polaris,IQ 600 LX,128,1.0,2,,standard,Top Gun II
+2007,Polaris,IQ 600 TOURING,136,1.0,2,,standard,Top Gun II
+2007,Polaris,SUPER SPORT,121,0.82,2,,standard,Top Gun II
+2007,Polaris,SWITCHBACK 600,144,1.25,2,,standard,Top Gun II
+2007,Polaris,TRAIL TOURING DELUXE,136,1.0,2,,standard,Top Gun II
+2008,Polaris,340 LX,121,0.82,2,,standard,Top Gun II
+2008,Polaris,550 LX,121,0.82,2,,standard,Top Gun II
+2008,Polaris,600 RR,121,1.25,2,,standard,Top Gun II
+2008,Polaris,DRAGON 600,121,1.25,2,,standard,Top Gun II
+2008,Polaris,DRAGON 700,121,1.25,2,,standard,Top Gun II
+2008,Polaris,DRAGON FST,121,1.25,2,,standard,Top Gun II
+2008,Polaris,DRAGON SWITCHBACK 600,136,1.25,2,,standard,Top Gun II
+2008,Polaris,FSIQ TOURING,136,1.0,2,,standard,Top Gun II
+2008,Polaris,FST CRUISER IQ,136,1.0,2,,standard,Top Gun II
+2008,Polaris,FST TOURING IQ,136,1.0,2,,standard,Top Gun II
+2008,Polaris,IQ 600 LX,128,1.0,2,,standard,Top Gun II
+2008,Polaris,IQ 700,121,1.0,2,,standard,Top Gun II
+2008,Polaris,IQ SHIFT,121,0.91,2,,standard,Top Gun II
+2008,Polaris,IQ TURBO LX,128,1.0,2,,standard,Top Gun II
+2008,Polaris,IQ600 TOURING,136,1.0,2,,standard,Top Gun II
+2008,Polaris,SUPER SPORT,121,0.82,2,,standard,Top Gun II
+2008,Polaris,SWITCHBACK 600,136,1.25,2,,standard,Top Gun II
+2008,Polaris,SWITCHBACK 700,136,1.25,2,,standard,Top Gun II
+2008,Polaris,SWITCHBACK FST,136,1.25,2,,standard,Top Gun II
+2008,Polaris,TRAIL TOURING DELUXE,136,1.0,2,,standard,Top Gun II
+2009,Polaris,600 IQ SHIFT 136,136,1.0,2,,standard,Top Gun II
+2009,Polaris,DRAGON 600,121,1.25,2,,standard,Top Gun II
+2009,Polaris,DRAGON 800,121,1.25,2,,standard,Top Gun II
+2009,Polaris,DRAGON SWITCHBACK 600,136,1.25,2,,standard,Top Gun II
+2009,Polaris,DRAGON SWITCHBACK 800,136,1.25,2,,standard,Top Gun II
+2009,Polaris,DRAGON TURBO,121,1.25,2,,standard,Top Gun II
+2009,Polaris,FS TOURING,136,1.0,2,,standard,Top Gun II
+2009,Polaris,FST TOURING,136,1.0,2,,standard,Top Gun II
+2009,Polaris,IQ 600,121,1.0,2,,standard,Top Gun II
+2009,Polaris,IQ 800,121,1.0,2,,standard,Top Gun II
+2009,Polaris,IQ SHIFT 550,121,0.91,2,,standard,Top Gun II
+2009,Polaris,IQ SHIFT 600,121,0.91,2,,standard,Top Gun II
+2009,Polaris,IQ600 TOURING,136,1.0,2,,standard,Top Gun II
+2009,Polaris,SWITCHBACK 600,136,1.25,2,,standard,Top Gun II
+2009,Polaris,SWITCHBACK 800,136,1.25,2,,standard,Top Gun II
+2009,Polaris,SWITCHBACK TURBO,136,1.25,2,,standard,Top Gun II
+2009,Polaris,TRAIL RMK,136,1.0,2,,standard,Top Gun II
+2009,Polaris,TRAIL TOURING,136,1.0,2,,standard,Top Gun II
+2010,Polaris,600 LX,136,1.0,2,,standard,Top Gun II
+2010,Polaris,DRAGON 800,121,1.25,2,,standard,Top Gun II
+2010,Polaris,DRAGON SWITCHBACK 600,136,1.25,2,,standard,Top Gun II
+2010,Polaris,DRAGON SWITCHBACK 800,136,1.25,2,,standard,Top Gun II
+2010,Polaris,DRAGON TURBO,121,1.25,2,,standard,Top Gun II
+2010,Polaris,FST IQ TOURING,136,1.0,2,,standard,Top Gun II
+2010,Polaris,IQ 600,121,1.0,2,,standard,Top Gun II
+2010,Polaris,IQ 600 TOURING,136,1.0,2,,standard,Top Gun II
+2010,Polaris,IQ 800,121,1.0,2,,standard,Top Gun II
+2010,Polaris,IQ SHIFT 550,121,0.91,2,,standard,Top Gun II
+2010,Polaris,RUSH,120,1.25,2,,standard,Top Gun II
+2010,Polaris,SWITCH BACK TURBO,136,1.25,2,,standard,Top Gun II
+2010,Polaris,SWITCHBACK 600,136,1.25,2,,standard,Top Gun II
+2010,Polaris,SWITCHBACK 800,136,1.25,2,,standard,Top Gun II
+2010,Polaris,TRAIL TOURING,136,1.0,2,,standard,Top Gun II
+2010,Polaris,TURBO LX,136,1.0,2,,standard,Top Gun II
+2011,Polaris,550 IQ LXT,136,1.0,2,,standard,Top Gun II
+2011,Polaris,550 IQ SHIFT,121,0.91,2,,standard,Top Gun II
+2011,Polaris,550 SHIFT 136,136,1.25,2,,standard,Top Gun II
+2011,Polaris,600 IQ LXT,136,1.0,2,,standard,Top Gun II
+2011,Polaris,600 IQ SHIFT,121,0.91,2,,standard,Top Gun II
+2011,Polaris,600 RUSH,121,1.0,2,,standard,Top Gun II
+2011,Polaris,600 RUSH LX,121,1.0,2,,standard,Top Gun II
+2011,Polaris,600 RUSH PRO-R,121,1.25,2,,standard,Top Gun II
+2011,Polaris,600 SHIFT 136,136,1.25,2,,standard,Top Gun II
+2011,Polaris,600 SWITCHBACK,136,1.25,2,,standard,Top Gun II
+2011,Polaris,800 RUSH,121,1.0,2,,standard,Top Gun II
+2011,Polaris,800 RUSH PRO-R,121,1.25,2,,standard,Top Gun II
+2011,Polaris,800 SWITCHBACK,144,1.352,2,,standard,Top Gun II
+2011,Polaris,FS IQ WIDE TRACK,156,1.25,2,,standard,Top Gun II
+2011,Polaris,TURBO IQ,121,1.25,2,,standard,Top Gun II
+2011,Polaris,TURBO IQ LX,136,1.0,2,,standard,Top Gun II
+2011,Polaris,TURBO IQ LXT,136,1.0,2,,standard,Top Gun II
+2011,Polaris,WIDE TRACK LX,156,1.0,2,,standard,Top Gun II
+2012,Polaris,550 IQ LXT,136,1.0,2,,standard,Top Gun II
+2012,Polaris,550 IQ SHIFT,121,0.91,2,,standard,Top Gun II
+2012,Polaris,550 SHIFT 136,136,1.25,2,,standard,Top Gun II
+2012,Polaris,600 FS IQ WIDE TRACK,156,1.25,2,,standard,Top Gun II
+2012,Polaris,600 IQ LXT,136,1.0,2,,standard,Top Gun II
+2012,Polaris,600 IQ SHIFT,121,0.91,2,,standard,Top Gun II
+2012,Polaris,600 RUSH,121,1.0,2,,standard,Top Gun II
+2012,Polaris,600 RUSH PRO-R,121,1.25,2,,standard,Top Gun II
+2012,Polaris,600 SWITCHBACK,136,1.25,2,,standard,Top Gun II
+2012,Polaris,600 SWITCHBACK ADVENTURE,136,1.352,2,,standard,Top Gun II
+2012,Polaris,600 SWITCHBACK PRO-R,136,1.352,2,,standard,Top Gun II
+2012,Polaris,800 RUSH,121,1.0,2,,standard,Top Gun II
+2012,Polaris,800 RUSH PRO-R,121,1.25,2,,standard,Top Gun II
+2012,Polaris,800 RUSH PRO-R-LE,121,1.352,2,,standard,Top Gun II
+2012,Polaris,800 SWITCHBACK,136,1.25,2,,standard,Top Gun II
+2012,Polaris,800 SWITCHBACK ASSAULT,144,1.352,2,,standard,Top Gun II
+2012,Polaris,800 SWITCHBACK PRO-R,136,1.352,2,,standard,Top Gun II
+2012,Polaris,FS IQ WIDE TRACK,156,1.25,2,,standard,Top Gun II
+2012,Polaris,TURBO IQ,121,1.25,2,,standard,Top Gun II
+2012,Polaris,TURBO IQ LX,136,1.0,2,,standard,Top Gun II
+2012,Polaris,TURBO IQ LXT,136,1.0,2,,standard,Top Gun II
+2013,Polaris,550 IQ LXT,136,1.0,2,,standard,Top Gun II
+2013,Polaris,550 IQ SHIFT,121,0.91,2,,standard,Top Gun II
+2013,Polaris,550 IQ SHIFT CANADA,136,1.352,2,,standard,Top Gun II
+2013,Polaris,550 SHIFT 136,136,1.25,2,,standard,Top Gun II
+2013,Polaris,600 INDY,121,0.91,2,,standard,Top Gun II
+2013,Polaris,600 IQ LXT,136,1.0,2,,standard,Top Gun II
+2013,Polaris,600 IQ SHIFT,121,0.91,2,,standard,Top Gun II
+2013,Polaris,600 RUSH,121,1.0,2,,standard,Top Gun II
+2013,Polaris,600 RUSH PRO-R,121,1.25,2,,standard,Top Gun II
+2013,Polaris,600 SWITCHBACK,136,1.352,2,,standard,Top Gun II
+2013,Polaris,600 SWITCHBACK ADVENTURE,136,1.352,2,,standard,Top Gun II
+2013,Polaris,600 SWITCHBACK PRO-R,136,1.352,2,,standard,Top Gun II
+2013,Polaris,800 INDY SP,121,1.0,2,,standard,Top Gun II
+2013,Polaris,800 IQ WIDE TRACK,156,1.25,2,,standard,Top Gun II
+2013,Polaris,800 RUSH,121,1.0,2,,standard,Top Gun II
+2013,Polaris,800 RUSH PRO-R,121,1.25,2,,standard,Top Gun II
+2013,Polaris,800 SWITCHBACK,136,1.25,2,,standard,Top Gun II
+2013,Polaris,800 SWITCHBACK ASSAULT,144,1.352,2,,standard,Top Gun II
+2013,Polaris,800 SWITCHBACK PRO-R,136,1.352,2,,standard,Top Gun II
+2013,Polaris,FS IQ WIDE TRACK,156,1.25,2,,standard,Top Gun II
+2013,Polaris,TURBO IQ LXT,136,1.0,2,,standard,Top Gun II
+2014,Polaris,550 ADVENTURE 144,144,1.352,2,,standard,Top Gun II
+2014,Polaris,550 INDY,121,0.91,2,,standard,Top Gun II
+2014,Polaris,550 INDY 144,144,1.352,2,,standard,Top Gun II
+2014,Polaris,550 INDY LXT 144,144,1.0,2,,standard,Top Gun II
+2014,Polaris,550 INDY VOYAGER,144,1.352,2,,standard,Top Gun II
+2014,Polaris,600 INDY,121,0.91,2,,standard,Top Gun II
+2014,Polaris,600 INDY SP,121,1.0,2,,standard,Top Gun II
+2014,Polaris,600 IQ LXT,136,1.0,2,,standard,Top Gun II
+2014,Polaris,600 IQ WIDE TRACK,156,1.25,2,,standard,Top Gun II
+2014,Polaris,600 RUSH PRO-R,121,1.25,2,,standard,Top Gun II
+2014,Polaris,600 SWITCHBACK,136,1.25,2,,standard,Top Gun II
+2014,Polaris,600 SWITCHBACK ADVENTURE,136,1.352,2,,standard,Top Gun II
+2014,Polaris,600 SWITCHBACK PRO-R,136,1.352,2,,standard,Top Gun II
+2014,Polaris,800 INDY SP,121,1.0,2,,standard,Top Gun II
+2014,Polaris,800 RUSH PRO-R,121,1.25,2,,standard,Top Gun II
+2014,Polaris,800 SWITCHBACK,136,1.25,2,,standard,Top Gun II
+2014,Polaris,800 SWITCHBACK ADVENTURE,136,1.352,2,,standard,Top Gun II
+2014,Polaris,800 SWITCHBACK ASSAULT,144,1.352,2,,standard,Top Gun II
+2014,Polaris,800 SWITCHBACK PRO-R,136,1.352,2,,standard,Top Gun II
+2014,Polaris,TURBO IQ LXT,136,1.0,2,,standard,Top Gun II
+2015,Polaris,550 Indy,121,0.91,2,,standard,Top Gun II
+2015,Polaris,550 Indy 144,144,1.352,2,,standard,Top Gun II
+2015,Polaris,550 Indy Adventure 144,144,1.352,2,,standard,Top Gun II
+2015,Polaris,550 Indy Adventure 155 / Voyageur 155,155,1.6,2,,standard,Top Gun II
+2015,Polaris,550 Indy LXT 144,144,1.0,2,,standard,Top Gun II
+2015,Polaris,550 Indy Voyaguer 144,144,1.352,2,,standard,Top Gun II
+2015,Polaris,600 IQ LXT,136,1.0,2,,standard,Top Gun II
+2015,Polaris,600 IQ Widetrack,156,1.25,2,,standard,Top Gun II
+2015,Polaris,600 Indy,121,0.91,2,,standard,Top Gun II
+2015,Polaris,600 Indy SP,121,1.0,2,,standard,Top Gun II
+2015,Polaris,600 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2015,Polaris,600 Switchback Adventure,137,1.352,2,,standard,Top Gun II
+2015,Polaris,600 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2015,Polaris,600 Switchback Pro- S,137,1.25,2,,standard,Top Gun II
+2015,Polaris,800 Indy SP,121,1.0,2,,standard,Top Gun II
+2015,Polaris,800 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2015,Polaris,800 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2015,Polaris,800 Switchback Pro-S,137,1.25,2,,standard,Top Gun II
+2016,Polaris,550 Indy,121,0.91,2,,standard,Top Gun II
+2016,Polaris,550 Indy 144,144,1.352,2,,standard,Top Gun II
+2016,Polaris,550 Indy Adventure 144 550,144,1.352,2,,standard,Top Gun II
+2016,Polaris,550 Indy LXT 144,144,1.0,2,,standard,Top Gun II
+2016,Polaris,550 Indy Voyageur 144,144,1.352,2,,standard,Top Gun II
+2016,Polaris,550 Widetrack LX,156,1.0,2,,standard,Top Gun II
+2016,Polaris,600 IQ Widetrack,156,1.25,2,,standard,Top Gun II
+2016,Polaris,600 Indy,121,0.91,2,,standard,Top Gun II
+2016,Polaris,600 Indy SP,121,1.0,2,,standard,Top Gun II
+2016,Polaris,600 Indy SP Terrain Dominator LE,121,1.25,2,,standard,Top Gun II
+2016,Polaris,600 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2016,Polaris,600 Switchback Adventure,137,1.352,2,,standard,Top Gun II
+2016,Polaris,600 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2016,Polaris,600 Switchback Pro- S,137,1.25,2,,standard,Top Gun II
+2016,Polaris,800 Indy SP,121,1.0,2,,standard,Top Gun II
+2016,Polaris,800 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2016,Polaris,800 Rush Pro-S Limited Ed.,120,1.352,2,,standard,Top Gun II
+2016,Polaris,800 Switchback Adventure,137,1.352,2,,standard,Top Gun II
+2016,Polaris,800 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2016,Polaris,800 Switchback Pro-S,137,1.25,2,,standard,Top Gun II
+2016,Polaris,Indy Adventure 155 & Voyageur 155,155,1.6,2,,standard,Top Gun II
+2017,Polaris,550 Indy,121,0.91,2,,standard,Top Gun II
+2017,Polaris,550 Indy 144,144,1.352,2,,standard,Top Gun II
+2017,Polaris,550 Indy Adventure 144,144,1.352,2,,standard,Top Gun II
+2017,Polaris,550 Indy Adventure155 & Voyageur 155,155,1.6,2,,standard,Top Gun II
+2017,Polaris,550 Indy LXT 144,144,1.0,2,,standard,Top Gun II
+2017,Polaris,550 Indy Voyageur 144,144,1.352,2,,standard,Top Gun II
+2017,Polaris,550 Widetrack LX,156,1.0,2,,standard,Top Gun II
+2017,Polaris,600 IQ Widetrack,156,1.25,2,,standard,Top Gun II
+2017,Polaris,600 Indy,121,0.91,2,,standard,Top Gun II
+2017,Polaris,600 Indy SP,121,1.0,2,,standard,Top Gun II
+2017,Polaris,600 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2017,Polaris,600 Rush XCR,121,1.352,2,,standard,Top Gun II
+2017,Polaris,600 Switchback Adventure,137,1.352,2,,standard,Top Gun II
+2017,Polaris,600 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2017,Polaris,600 Switchback Pro- S,137,1.25,2,,standard,Top Gun II
+2017,Polaris,800 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2017,Polaris,800 Rush XCR,121,1.352,2,,standard,Top Gun II
+2017,Polaris,800 Switchback Adventure,137,1.25,2,,standard,Top Gun II
+2017,Polaris,800 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2017,Polaris,800 Switchback Pro-S,137,1.25,2,,standard,Top Gun II
+2018,Polaris,550 Indy,121,0.91,2,,standard,Top Gun II
+2018,Polaris,550 Indy 144,144,1.352,2,,standard,Top Gun II
+2018,Polaris,550 Indy Adventure 144,144,1.352,2,,standard,Top Gun II
+2018,Polaris,550 Indy Adventure155 & Voyageur 155,155,1.6,2,,standard,Top Gun II
+2018,Polaris,550 Indy LXT 144,144,1.0,2,,standard,Top Gun II
+2018,Polaris,550 Indy Voyageur 144,144,1.352,2,,standard,Top Gun II
+2018,Polaris,550 Widetrack LX,156,1.0,2,,standard,Top Gun II
+2018,Polaris,600 Indy,121,0.91,2,,standard,Top Gun II
+2018,Polaris,600 Indy SP,121,1.0,2,,standard,Top Gun II
+2018,Polaris,600 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2018,Polaris,600 Rush XCR,121,1.352,2,,standard,Top Gun II
+2018,Polaris,600 Switchback Adventure,137,1.352,2,,standard,Top Gun II
+2018,Polaris,600 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2018,Polaris,600 Switchback Assault 144,144,1.6,2,,standard,Top Gun II
+2018,Polaris,600 Switchback Pro-S,137,1.25,2,,standard,Top Gun II
+2018,Polaris,600 Switchback SP,144,1.352,2,,standard,Top Gun II
+2018,Polaris,600 Switchback XCR,136,1.352,2,,standard,Top Gun II
+2018,Polaris,800 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2018,Polaris,800 Rush Pro-X,120,1.25,2,,standard,Top Gun II
+2018,Polaris,800 Rush Pro-X,120,1.352,2,,standard,Top Gun II
+2018,Polaris,800 Rush Pro-X,120,1.75,2,,standard,Top Gun II
+2018,Polaris,800 Rush XCR,121,1.352,2,,standard,Top Gun II
+2018,Polaris,800 Switchback Adventure,137,1.352,2,,standard,Top Gun II
+2018,Polaris,800 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2018,Polaris,800 Switchback Assault 144,144,1.6,2,,standard,Top Gun II
+2018,Polaris,800 Switchback Pro-S,137,1.25,2,,standard,Top Gun II
+2018,Polaris,800 Switchback Pro-X,137,1.25,2,,standard,Top Gun II
+2018,Polaris,800 Switchback Pro-X,137,1.352,2,,standard,Top Gun II
+2018,Polaris,800 Switchback Pro-X,137,1.75,2,,standard,Top Gun II
+2018,Polaris,800 Switchback XCR,136,1.352,2,,standard,Top Gun II
+2018,Polaris,800 Titan SP,155,1.375,2,,standard,Top Gun II
+2019,Polaris,550 Indy,121,0.91,2,,standard,Top Gun II
+2019,Polaris,550 Indy 144,144,1.352,2,,standard,Top Gun II
+2019,Polaris,550 Indy Adventure 144,144,1.352,2,,standard,Top Gun II
+2019,Polaris,550 Indy Adventure155 & Voyageur 155,155,1.6,2,,standard,Top Gun II
+2019,Polaris,550 Indy LXT 144,144,1.0,2,,standard,Top Gun II
+2019,Polaris,550 Indy Voyageur 144,144,1.352,2,,standard,Top Gun II
+2019,Polaris,550 Widetrack LX,156,1.0,2,,standard,Top Gun II
+2019,Polaris,600 Indy,121,0.91,2,,standard,Top Gun II
+2019,Polaris,600 Indy SP / XC,129,1.25,2,,standard,Top Gun II
+2019,Polaris,600 Indy SP / XC,129,1.352,2,,standard,Top Gun II
+2019,Polaris,600 Indy SP / XC,129,1.5,2,,standard,Top Gun II
+2019,Polaris,600 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2019,Polaris,600 Rush Pro-S,120,1.352,2,,standard,Top Gun II
+2019,Polaris,600 Rush Pro-S,120,1.5,2,,standard,Top Gun II
+2019,Polaris,600 Rush XCR,121,1.352,2,,standard,Top Gun II
+2019,Polaris,600 Rush XCR,121,1.75,2,,standard,Top Gun II
+2019,Polaris,600 Switchback Adventure,137,1.352,2,,standard,Top Gun II
+2019,Polaris,600 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2019,Polaris,600 Switchback Assault 144,144,1.6,2,,standard,Top Gun II
+2019,Polaris,600 Switchback Pro-S,137,1.25,2,,standard,Top Gun II
+2019,Polaris,600 Switchback Pro-S,137,1.352,2,,standard,Top Gun II
+2019,Polaris,600 Switchback Pro-S,137,1.5,2,,standard,Top Gun II
+2019,Polaris,600 Switchback SP,144,1.352,2,,standard,Top Gun II
+2019,Polaris,600 Switchback XCR,136,1.352,2,,standard,Top Gun II
+2019,Polaris,600 Switchback XCR,136,1.75,2,,standard,Top Gun II
+2019,Polaris,800 Switchback Adventure,137,1.352,2,,standard,Top Gun II
+2019,Polaris,800/850 Indy XC,129,1.25,2,,standard,Top Gun II
+2019,Polaris,800/850 Indy XC,129,1.352,2,,standard,Top Gun II
+2019,Polaris,800/850 Indy XC,129,1.5,2,,standard,Top Gun II
+2019,Polaris,800/850 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2019,Polaris,800/850 Rush Pro-S,120,1.352,2,,standard,Top Gun II
+2019,Polaris,800/850 Rush Pro-S,120,1.5,2,,standard,Top Gun II
+2019,Polaris,800/850 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2019,Polaris,800/850 Switchback Assault 144,144,1.6,2,,standard,Top Gun II
+2019,Polaris,800/850 Switchback Pro S,137,1.25,2,,standard,Top Gun II
+2019,Polaris,800/850 Switchback Pro S,137,1.352,2,,standard,Top Gun II
+2019,Polaris,800/850 Switchback Pro S,137,1.5,2,,standard,Top Gun II
+2019,Polaris,850 Rush XCR,120,1.352,2,,standard,Top Gun II
+2019,Polaris,850 Rush XCR,120,1.75,2,,standard,Top Gun II
+2019,Polaris,850 Switchback XCR,136,1.352,2,,standard,Top Gun II
+2019,Polaris,850 Switchback XCR,136,1.75,2,,standard,Top Gun II
+2019,Polaris,Indy EVO,121,0.91,2,,standard,Top Gun II
+2020,Polaris,550 Indly LXT 144,144,1.0,2,,standard,Top Gun II
+2020,Polaris,550 Indly LXT 144,144,1.352,2,,standard,Top Gun II
+2020,Polaris,550 Indy,121,0.91,2,,standard,Top Gun II
+2020,Polaris,550 Indy 144,144,1.352,2,,standard,Top Gun II
+2020,Polaris,550 Indy Adventure 144,144,1.352,2,,standard,Top Gun II
+2020,Polaris,550 Indy Adventure 155,155,1.6,2,,standard,Top Gun II
+2020,Polaris,550 Indy Voyageur 144,144,1.352,2,,standard,Top Gun II
+2020,Polaris,550 Indy Voyageur 155,155,1.6,2,,standard,Top Gun II
+2020,Polaris,600 Indy,121,0.91,2,,standard,Top Gun II
+2020,Polaris,600 Indy SP/XC 129,129,1.25,2,,standard,Top Gun II
+2020,Polaris,600 Indy SP/XC 129,129,1.352,2,,standard,Top Gun II
+2020,Polaris,600 Indy SP/XC 129,129,1.5,2,,standard,Top Gun II
+2020,Polaris,600 Indy SP/XC/Adventure 137,137,1.25,2,,standard,Top Gun II
+2020,Polaris,600 Indy SP/XC/Adventure 137,137,1.352,2,,standard,Top Gun II
+2020,Polaris,600 Indy SP/XC/Adventure 137,137,1.5,2,,standard,Top Gun II
+2020,Polaris,600 Indy XCR,128,1.25,2,,standard,Top Gun II
+2020,Polaris,600 Indy XCR,128,1.352,2,,standard,Top Gun II
+2020,Polaris,600 Indy XCR,128,1.75,2,,standard,Top Gun II
+2020,Polaris,600 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2020,Polaris,600 Rush Pro-S,120,1.352,2,,standard,Top Gun II
+2020,Polaris,600 Rush Pro-S,120,1.5,2,,standard,Top Gun II
+2020,Polaris,600 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2020,Polaris,600 Switchback Assault 144,144,1.6,2,,standard,Top Gun II
+2020,Polaris,600 Switchback XCR,136,1.25,2,,standard,Top Gun II
+2020,Polaris,600 Switchback XCR,136,1.352,2,,standard,Top Gun II
+2020,Polaris,600 Switchback XCR,136,1.75,2,,standard,Top Gun II
+2020,Polaris,800 Titan Adventure,155,1.5,2,,standard,Top Gun II
+2020,Polaris,800 Titan SP,155,1.375,2,,standard,Top Gun II
+2020,Polaris,800 Titan XC,154,1.375,2,,standard,Top Gun II
+2020,Polaris,800 Titan XC,154,1.6,2,,standard,Top Gun II
+2020,Polaris,800 Titan XC,154,1.8,2,,standard,Top Gun II
+2020,Polaris,800/850 Incy XC/Adventure 137,137,1.25,2,,standard,Top Gun II
+2020,Polaris,800/850 Incy XC/Adventure 137,137,1.352,2,,standard,Top Gun II
+2020,Polaris,800/850 Incy XC/Adventure 137,137,1.5,2,,standard,Top Gun II
+2020,Polaris,800/850 Indy XC 129,129,1.25,2,,standard,Top Gun II
+2020,Polaris,800/850 Indy XC 129,129,1.352,2,,standard,Top Gun II
+2020,Polaris,800/850 Indy XC 129,129,1.5,2,,standard,Top Gun II
+2020,Polaris,800/850 Indy XCR,128,1.25,2,,standard,Top Gun II
+2020,Polaris,800/850 Indy XCR,128,1.35,2,,standard,Top Gun II
+2020,Polaris,800/850 Indy XCR,128,1.75,2,,standard,Top Gun II
+2020,Polaris,800/850 Rush Pro-S,120,1.25,2,,standard,Top Gun II
+2020,Polaris,800/850 Rush Pro-S,120,1.352,2,,standard,Top Gun II
+2020,Polaris,800/850 Rush Pro-S,120,1.5,2,,standard,Top Gun II
+2020,Polaris,800/850 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2020,Polaris,800/850 Switchback Assault 144,144,1.6,2,,standard,Top Gun II
+2020,Polaris,800/850 Switchback Pro S,137,1.25,2,,standard,Top Gun II
+2020,Polaris,800/850 Switchback Pro S,137,1.352,2,,standard,Top Gun II
+2020,Polaris,800/850 Switchback Pro S,137,1.5,2,,standard,Top Gun II
+2020,Polaris,800/850 Switchback XCR,136,1.25,2,,standard,Top Gun II
+2020,Polaris,800/850 Switchback XCR,136,1.35,2,,standard,Top Gun II
+2020,Polaris,800/850 Switchback XCR,136,1.75,2,,standard,Top Gun II
+2020,Polaris,Indy EVO,121,0.91,2,,standard,Top Gun II
+2021,Polaris,550 INDY 121,121,0.91,2,,standard,Top Gun II
+2021,Polaris,550 INDY 144,144,1.352,2,,standard,Top Gun II
+2021,Polaris,550 INDY Adventure 144,144,1.352,2,,standard,Top Gun II
+2021,Polaris,550 INDY Adventure 155,155,1.6,2,,standard,Top Gun II
+2021,Polaris,550 INDY EVO,121,0.91,2,,standard,Top Gun II
+2021,Polaris,550 INDY LXT,144,1.0,2,,standard,Top Gun II
+2021,Polaris,550 INDY LXT Northstar Edition,144,1.352,2,,standard,Top Gun II
+2021,Polaris,550 Voyageur 144,144,1.352,2,,standard,Top Gun II
+2021,Polaris,550 Voyageur 155,155,1.6,2,,standard,Top Gun II
+2021,Polaris,600 INDY Adventure 137,137,1.25,2,,standard,Top Gun II
+2021,Polaris,600 INDY Adventure 137,137,1.352,2,,standard,Top Gun II
+2021,Polaris,600 INDY Adventure 137,137,1.5,2,,standard,Top Gun II
+2021,Polaris,600 INDY SP 129,129,1.25,2,,standard,Top Gun II
+2021,Polaris,600 INDY SP 137,137,1.25,2,,standard,Top Gun II
+2021,Polaris,600 INDY XC 129,129,1.25,2,,standard,Top Gun II
+2021,Polaris,600 INDY XC 129,129,1.352,2,,standard,Top Gun II
+2021,Polaris,600 INDY XC 129,129,1.5,2,,standard,Top Gun II
+2021,Polaris,600 INDY XC 137,137,1.25,2,,standard,Top Gun II
+2021,Polaris,600 INDY XC 137,137,1.352,2,,standard,Top Gun II
+2021,Polaris,600 INDY XC 137,137,1.5,2,,standard,Top Gun II
+2021,Polaris,600 INDY XCR,128,1.25,2,,standard,Top Gun II
+2021,Polaris,600 INDY XCR,128,1.352,2,,standard,Top Gun II
+2021,Polaris,600 INDY XCR,128,1.75,2,,standard,Top Gun II
+2021,Polaris,600 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2021,Polaris,600 Switchback Assault 144,144,1.6,2,,standard,Top Gun II
+2021,Polaris,600 Switchback PRO S,137,1.25,2,,standard,Top Gun II
+2021,Polaris,600 Switchback PRO S,137,1.352,2,,standard,Top Gun II
+2021,Polaris,600 Switchback PRO S,137,1.5,2,,standard,Top Gun II
+2021,Polaris,600 Switchback XCR,136,1.25,2,,standard,Top Gun II
+2021,Polaris,600 Switchback XCR,136,1.352,2,,standard,Top Gun II
+2021,Polaris,600 Switchback XCR,136,1.75,2,,standard,Top Gun II
+2021,Polaris,600 Voyageur 144,144,1.352,2,,standard,Top Gun II
+2021,Polaris,650 INDY VR1 129,129,1.25,2,,standard,Top Gun II
+2021,Polaris,650 INDY VR1 129,129,1.352,2,,standard,Top Gun II
+2021,Polaris,650 INDY VR1 129,129,1.5,2,,standard,Top Gun II
+2021,Polaris,650 INDY VR1 137,137,1.25,2,,standard,Top Gun II
+2021,Polaris,650 INDY VR1 137,137,1.352,2,,standard,Top Gun II
+2021,Polaris,650 INDY VR1 137,137,1.5,2,,standard,Top Gun II
+2021,Polaris,650 INDY XC Launch Edition 129,129,1.25,2,,standard,Top Gun II
+2021,Polaris,650 INDY XC Launch Edition 129,129,1.352,2,,standard,Top Gun II
+2021,Polaris,650 INDY XC Launch Edition 129,129,1.5,2,,standard,Top Gun II
+2021,Polaris,650 INDY XC Launch Edition 137,137,1.25,2,,standard,Top Gun II
+2021,Polaris,650 INDY XC Launch Edition 137,137,1.352,2,,standard,Top Gun II
+2021,Polaris,650 INDY XC Launch Edition 137,137,1.5,2,,standard,Top Gun II
+2021,Polaris,650 Switchback Assault 146,146,1.352,2,,standard,Top Gun II
+2021,Polaris,650 Switchback Assault 146,146,1.5,2,,standard,Top Gun II
+2021,Polaris,650 Switchback Assault 146,146,1.6,2,,standard,Top Gun II
+2021,Polaris,800 TITAN Adventure 155,155,1.5,2,,standard,Top Gun II
+2021,Polaris,800 TITAN Adventure 155,155,1.8,2,,standard,Top Gun II
+2021,Polaris,800 TITAN XC 155,155,1.5,2,,standard,Top Gun II
+2021,Polaris,800 TITAN XC 155,155,1.8,2,,standard,Top Gun II
+2021,Polaris,850 INDY Adventure 137,137,1.25,2,,standard,Top Gun II
+2021,Polaris,850 INDY Adventure 137,137,1.352,2,,standard,Top Gun II
+2021,Polaris,850 INDY Adventure 137,137,1.5,2,,standard,Top Gun II
+2021,Polaris,850 INDY VR1 129,129,1.25,2,,standard,Top Gun II
+2021,Polaris,850 INDY VR1 129,129,1.352,2,,standard,Top Gun II
+2021,Polaris,850 INDY VR1 129,129,1.5,2,,standard,Top Gun II
+2021,Polaris,850 INDY VR1 137,137,1.25,2,,standard,Top Gun II
+2021,Polaris,850 INDY VR1 137,137,1.352,2,,standard,Top Gun II
+2021,Polaris,850 INDY VR1 137,137,1.5,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC 129,129,1.25,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC 129,129,1.352,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC 129,129,1.5,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC 137,137,1.25,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC 137,137,1.352,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC 137,137,1.5,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC Launch Edition 129,129,1.25,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC Launch Edition 129,129,1.352,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC Launch Edition 129,129,1.5,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC Launch Edition 137,137,1.25,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC Launch Edition 137,137,1.352,2,,standard,Top Gun II
+2021,Polaris,850 INDY XC Launch Edition 137,137,1.5,2,,standard,Top Gun II
+2021,Polaris,850 INDY XCR,128,1.25,2,,standard,Top Gun II
+2021,Polaris,850 INDY XCR,128,1.35,2,,standard,Top Gun II
+2021,Polaris,850 INDY XCR,128,1.75,2,,standard,Top Gun II
+2021,Polaris,850 Switchback Assault 144,144,1.352,2,,standard,Top Gun II
+2021,Polaris,850 Switchback Assault 144,144,1.6,2,,standard,Top Gun II
+2021,Polaris,850 Switchback Assault 146,146,1.352,2,,standard,Top Gun II
+2021,Polaris,850 Switchback Assault 146,146,1.6,2,,standard,Top Gun II
+2021,Polaris,850 Switchback PRO S,137,1.25,2,,standard,Top Gun II
+2021,Polaris,850 Switchback PRO S,137,1.352,2,,standard,Top Gun II
+2021,Polaris,850 Switchback PRO S,137,1.5,2,,standard,Top Gun II
+2021,Polaris,850 Switchback XCR,136,1.25,2,,standard,Top Gun II
+2021,Polaris,850 Switchback XCR,136,1.35,2,,standard,Top Gun II
+2021,Polaris,850 Switchback XCR,136,1.75,2,,standard,Top Gun II
+2022,Polaris,650 Switchback Assault,146,1.352,2,,standard,Top Gun II
+2022,Polaris,650 Switchback Assault,146,1.6,2,,standard,Top Gun II
+2022,Polaris,650 Switchback XC,146,1.352,2,,standard,Top Gun II
+2022,Polaris,650 Switchback XC,146,1.6,2,,standard,Top Gun II
+2022,Polaris,800 Titan Adventure,155,1.5,2,,standard,Top Gun II
+2022,Polaris,800 Titan Adventure,155,1.8,2,,standard,Top Gun II
+2022,Polaris,800 Titan XC,155,1.5,2,,standard,Top Gun II
+2022,Polaris,800 Titan XC,155,1.8,2,,standard,Top Gun II
+2022,Polaris,850 Switchback Assault,146,1.352,2,,standard,Top Gun II
+2022,Polaris,850 Switchback Assault,146,1.6,2,,standard,Top Gun II
+2022,Polaris,850 Switchback XC,146,1.352,2,,standard,Top Gun II
+2022,Polaris,850 Switchback XC,146,1.6,2,,standard,Top Gun II
+2022,Polaris,Indy 550 - 121,121,0.91,2,,standard,Top Gun II
+2022,Polaris,Indy 550 - 144,144,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy Adventure 550 - 144,144,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy Adventure 550 - 155,155,1.6,2,,standard,Top Gun II
+2022,Polaris,Indy Adventure 650 - 137,137,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy Adventure 650 - 137,137,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy Adventure 650 - 137,137,1.5,2,,standard,Top Gun II
+2022,Polaris,Indy Adventure 850 - 137,137,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy Adventure 850 - 137,137,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy Adventure 850 - 137,137,1.5,2,,standard,Top Gun II
+2022,Polaris,Indy Evo,121,0.91,2,,standard,Top Gun II
+2022,Polaris,Indy LXT 550 - 144,144,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy SP 600 - 129,129,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy SP 600 - 137,137,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 650 - 129,129,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 650 - 129,129,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 650 - 129,129,1.5,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 650 - 137,137,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 650 - 137,137,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 650 - 137,137,1.5,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 850 - 129,129,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 850 - 129,129,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 850 - 129,129,1.5,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 850 - 137,137,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 850 - 137,137,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy VR1 850 - 137,137,1.6,2,,standard,Top Gun II
+2022,Polaris,Indy XC 650 - 129,129,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy XC 650 - 129,129,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy XC 650 - 129,129,1.5,2,,standard,Top Gun II
+2022,Polaris,Indy XC 650 - 137,137,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy XC 650 - 137,137,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy XC 650 - 137,137,1.5,2,,standard,Top Gun II
+2022,Polaris,Indy XC 850 - 129,129,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy XC 850 - 129,129,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy XC 850 - 129,129,1.5,2,,standard,Top Gun II
+2022,Polaris,Indy XC 850 - 137,137,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy XC 850 - 137,137,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy XC 850 - 137,137,1.5,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 650 - 128,128,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 650 - 128,128,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 650 - 128,128,1.6,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 650 - 136,136,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 650 - 136,136,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 650 - 136,136,1.6,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 850 - 128,128,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 850 - 128,128,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 850 - 128,128,1.6,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 850 - 136,136,1.25,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 850 - 136,136,1.352,2,,standard,Top Gun II
+2022,Polaris,Indy XCR 850 - 136,136,1.6,2,,standard,Top Gun II
+2022,Polaris,Voyager 550 - 144,144,1.25,2,,standard,Top Gun II
+2022,Polaris,Voyager 550 - 155,155,1.6,2,,standard,Top Gun II
+2022,Polaris,Voyager 650 - 146,146,1.6,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 650 - 129,129,1.25,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 650 - 129,129,1.352,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 650 - 129,129,1.5,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 650 - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 650 - 137,137,1.352,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 650 - 137,137,1.5,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 - 129,129,1.25,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 - 129,129,1.352,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 - 129,129,1.5,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 - 137,137,1.352,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 - 137,137,1.5,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 BOOST - 137,137,1.0,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 BOOST - 137,137,1.35,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 BOOST 129,129,1.0,2,,standard,Top Gun II
+2023,Polaris,INDY VR1 850 BOOST 129,129,1.35,2,,standard,Top Gun II
+2023,Polaris,INDY XC S4 PROSTAR - 129,129,1.0,2,,standard,Top Gun II
+2023,Polaris,INDY XC S4 PROSTAR - 129,129,1.35,2,,standard,Top Gun II
+2023,Polaris,INDY XC S4 PROSTAR - 137,137,1.0,2,,standard,Top Gun II
+2023,Polaris,INDY XC S4 PROSTAR - 137,137,1.35,2,,standard,Top Gun II
+2023,Polaris,Indy 550 - 121,121,0.91,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 4S PROSTAR - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 4S PROSTAR - 137,137,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 4S PROSTAR - 137,137,1.5,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 550 - 144,144,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 550 - 155,155,1.6,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 650 - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 650 - 137,137,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 650 - 137,137,1.5,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 850 - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 850 - 137,137,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure 850 - 137,137,1.5,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure X2 650 - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure X2 650 - 137,137,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure X2 650 - 137,137,1.5,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure X2 S4 PROSTAR - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure X2 S4 PROSTAR - 137,137,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy Adventure X2 S4 PROSTAR - 137,137,1.5,2,,standard,Top Gun II
+2023,Polaris,Indy Evo,121,0.91,2,,standard,Top Gun II
+2023,Polaris,Indy LXT 550 - 144,144,1.0,2,,standard,Top Gun II
+2023,Polaris,Indy SP 650 - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy XC 650 - 129,129,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy XC 650 - 129,129,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy XC 650 - 129,129,1.5,2,,standard,Top Gun II
+2023,Polaris,Indy XC 650 - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy XC 650 - 137,137,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy XC 650 - 137,137,1.5,2,,standard,Top Gun II
+2023,Polaris,Indy XC 850 - 129,129,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy XC 850 - 129,129,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy XC 850 - 129,129,1.5,2,,standard,Top Gun II
+2023,Polaris,Indy XC 850 - 137,137,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy XC 850 - 137,137,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy XC 850 - 137,137,1.5,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 650 - 128,128,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 650 - 128,128,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 650 - 128,128,1.6,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 650 - 136,136,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 650 - 136,136,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 650 - 136,136,1.6,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 850 - 128,128,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 850 - 128,128,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 850 - 128,128,1.6,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 850 - 136,136,1.25,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 850 - 136,136,1.352,2,,standard,Top Gun II
+2023,Polaris,Indy XCR 850 - 136,136,1.6,2,,standard,Top Gun II
+2023,Polaris,Switchback Assault - 650,146,1.352,2,,standard,Top Gun II
+2023,Polaris,Switchback Assault - 650,146,1.6,2,,standard,Top Gun II
+2023,Polaris,Switchback Assault - 850,146,1.352,2,,standard,Top Gun II
+2023,Polaris,Switchback Assault - 850,146,1.6,2,,standard,Top Gun II
+2023,Polaris,Switchback Assault - 850 BOOST,146,1.35,2,,standard,Top Gun II
+2023,Polaris,Switchback SP 650,146,1.6,2,,standard,Top Gun II
+2023,Polaris,Switchback Sport 550 - 144,144,1.25,2,,standard,Top Gun II
+2023,Polaris,Switchback XC - 650,146,1.352,2,,standard,Top Gun II
+2023,Polaris,Switchback XC - 650,146,1.6,2,,standard,Top Gun II
+2023,Polaris,Switchback XC - 850,146,1.352,2,,standard,Top Gun II
+2023,Polaris,Switchback XC - 850,146,1.6,2,,standard,Top Gun II
+2023,Polaris,Titan Adventure - 800,155,1.5,2,,standard,Top Gun II
+2023,Polaris,Titan Adventure - 800,155,1.8,2,,standard,Top Gun II
+2023,Polaris,Titan Adventure - S4 Prostar,155,1.5,2,,standard,Top Gun II
+2023,Polaris,Titan Adventure - S4 Prostar,155,1.8,2,,standard,Top Gun II
+2023,Polaris,Voyager 550 - 144,144,1.25,2,,standard,Top Gun II
+2023,Polaris,Voyager 550 - 155,155,1.6,2,,standard,Top Gun II
+2023,Polaris,Voyager 650 - 146,146,1.6,2,,standard,Top Gun II
+2023,Polaris,Voyager S4 Prostar - 146,146,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy 550 Sport - 121,121,0.91,2,,standard,Top Gun II
+2024,Polaris,Indy Adventure 4S PROSTAR - 137,137,1.0,2,,standard,Top Gun II
+2024,Polaris,Indy Adventure 4S PROSTAR - 137,137,1.35,2,,standard,Top Gun II
+2024,Polaris,Indy Adventure 650 - 137,137,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy Adventure 650 - 137,137,1.35,2,,standard,Top Gun II
+2024,Polaris,Indy Evo,121,0.91,2,,standard,Top Gun II
+2024,Polaris,Indy SP 650 - 137,137,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy VR1 650 - 137,137,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy VR1 650 - 137,137,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy VR1 650 - 137,137,1.5,2,,standard,Top Gun II
+2024,Polaris,Indy VR1 850 - 137,137,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy VR1 850 - 137,137,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy VR1 850 - 137,137,1.5,2,,standard,Top Gun II
+2024,Polaris,Indy VR1 850 BOOST - 137,137,1.0,2,,standard,Top Gun II
+2024,Polaris,Indy VR1 850 BOOST - 137,137,1.35,2,,standard,Top Gun II
+2024,Polaris,Indy XC 650 - 129,129,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy XC 650 - 129,129,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy XC 650 - 129,129,1.5,2,,standard,Top Gun II
+2024,Polaris,Indy XC 650 - 137,137,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy XC 650 - 137,137,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy XC 650 - 137,137,1.5,2,,standard,Top Gun II
+2024,Polaris,Indy XC 850 - 129,129,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy XC 850 - 129,129,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy XC 850 - 129,129,1.5,2,,standard,Top Gun II
+2024,Polaris,Indy XC 850 - 137,137,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy XC 850 - 137,137,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy XC 850 - 137,137,1.5,2,,standard,Top Gun II
+2024,Polaris,Indy XC S4 PROSTAR - 129,129,1.0,2,,standard,Top Gun II
+2024,Polaris,Indy XC S4 PROSTAR - 129,129,1.35,2,,standard,Top Gun II
+2024,Polaris,Indy XC S4 PROSTAR - 137,137,1.0,2,,standard,Top Gun II
+2024,Polaris,Indy XC S4 PROSTAR - 137,137,1.35,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 650 - 128,128,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 650 - 128,128,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 650 - 128,128,1.6,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 650 - 136,136,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 650 - 136,136,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 650 - 136,136,1.6,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 850 - 128,128,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 850 - 128,128,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 850 - 128,128,1.6,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 850 - 136,136,1.25,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 850 - 136,136,1.352,2,,standard,Top Gun II
+2024,Polaris,Indy XCR 850 - 136,136,1.6,2,,standard,Top Gun II
+2024,Polaris,Switchback Assault - 650,146,1.352,2,,standard,Top Gun II
+2024,Polaris,Switchback Assault - 650,146,1.5,2,,standard,Top Gun II
+2024,Polaris,Switchback Assault - 650,146,1.6,2,,standard,Top Gun II
+2024,Polaris,Switchback Assault - 850,146,1.35,2,,standard,Top Gun II
+2024,Polaris,Switchback Assault - 850,146,1.5,2,,standard,Top Gun II
+2024,Polaris,Switchback Assault - 850,146,1.6,2,,standard,Top Gun II
+2024,Polaris,Switchback Assault - 850 BOOST,146,1.35,2,,standard,Top Gun II
+2024,Polaris,Switchback SP 650,146,1.6,2,,standard,Top Gun II
+2024,Polaris,Switchback Sport 550 - 144,144,1.25,2,,standard,Top Gun II
+2024,Polaris,Switchback XC - 650,146,1.352,2,,standard,Top Gun II
+2024,Polaris,Switchback XC - 650,146,1.6,2,,standard,Top Gun II
+2024,Polaris,Switchback XC - 850,146,1.352,2,,standard,Top Gun II
+2024,Polaris,Switchback XC - 850,146,1.6,2,,standard,Top Gun II
+2024,Polaris,Titan Adventure - S4 Prostar,155,1.5,2,,standard,Top Gun II
+2024,Polaris,Titan Adventure - S4 Prostar,155,1.8,2,,standard,Top Gun II
+2024,Polaris,Voyager 550 - 144,144,1.352,2,,standard,Top Gun II
+2024,Polaris,Voyager 550 - 155,155,1.6,2,,standard,Top Gun II
+2024,Polaris,Voyager 550 Adventure - 144,144,1.352,2,,standard,Top Gun II
+2024,Polaris,Voyager 650 - 146,146,1.6,2,,standard,Top Gun II
+2024,Polaris,Voyager LXT 550 - 144,144,1.352,2,,standard,Top Gun II
+2024,Polaris,Voyager S4 Prostar - 146,146,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy 550 Sport - 121,121,0.91,2,,standard,Top Gun II
+2025,Polaris,Indy Adventure 4S PROSTAR - 137,137,1.0,2,,standard,Top Gun II
+2025,Polaris,Indy Adventure 4S PROSTAR - 137,137,1.35,2,,standard,Top Gun II
+2025,Polaris,Indy Adventure 650 - 137,137,1.25,2,,standard,Top Gun II
+2025,Polaris,Indy Adventure 650 - 137,137,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy Adventure 650 - 137,137,1.5,2,,standard,Top Gun II
+2025,Polaris,Indy SP 650 - 137,137,1.25,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 650 - 137,137,1.25,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 650 - 137,137,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 650 - 137,137,1.5,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 650 DYNAMIX - 137,137,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 850 - 137,137,1.25,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 850 - 137,137,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 850 - 137,137,1.5,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 850 BOOST - 137,137,1.0,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 850 BOOST - 137,137,1.35,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 850 BOOST DYNAMIX- 137,137,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy VR1 850 DYNAMIX - 137,137,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 650 - 128,128,1.25,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 650 - 128,128,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 650 - 128,128,1.6,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 650 - 136,136,1.25,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 650 - 136,136,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 650 - 136,136,1.6,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 850 - 128,128,1.25,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 850 - 128,128,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 850 - 128,128,1.6,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 850 - 136,136,1.25,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 850 - 136,136,1.352,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 850 - 136,136,1.6,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 9R - 128,128,1.35,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 9R - 128,128,1.6,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 9R - 136,136,1.35,2,,standard,Top Gun II
+2025,Polaris,Indy XCR 9R - 136,136,1.6,2,,standard,Top Gun II
+2025,Polaris,Switchback Assault - 650,146,1.352,2,,standard,Top Gun II
+2025,Polaris,Switchback Assault - 650,146,1.5,2,,standard,Top Gun II
+2025,Polaris,Switchback Assault - 650,146,1.6,2,,standard,Top Gun II
+2025,Polaris,Switchback Assault - 850,146,1.35,2,,standard,Top Gun II
+2025,Polaris,Switchback Assault - 850,146,1.5,2,,standard,Top Gun II
+2025,Polaris,Switchback Assault - 850,146,1.6,2,,standard,Top Gun II
+2025,Polaris,Switchback Assault - 850 BOOST,146,1.35,2,,standard,Top Gun II
+2025,Polaris,Switchback Assault - 9R,146,1.6,2,,standard,Top Gun II
+2025,Polaris,Switchback Sport 550 - 144,144,1.25,2,,standard,Top Gun II
+2025,Polaris,Switchback XC - 650,146,1.35,2,,standard,Top Gun II
+2025,Polaris,Switchback XC - 650,146,1.6,2,,standard,Top Gun II
+2025,Polaris,Titan Adventure - 650,155,1.5,2,,standard,Top Gun II
+2025,Polaris,Titan Adventure - 650,155,1.8,2,,standard,Top Gun II
+2025,Polaris,Titan Adventure - S4 Prostar,155,1.5,2,,standard,Top Gun II
+2025,Polaris,Voyager 550 - 144,144,1.352,2,,standard,Top Gun II
+2025,Polaris,Voyager 550 - 155,155,1.6,2,,standard,Top Gun II
+2025,Polaris,Voyager 550 Adventure - 144,144,1.352,2,,standard,Top Gun II
+2025,Polaris,Voyager 650 - 146,146,1.6,2,,standard,Top Gun II
+2025,Polaris,Voyager LXT 550 - 144,144,1.0,2,,standard,Top Gun II
+2025,Polaris,Voyager LXT 550 - 144,144,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy 550 Sport - 121,121,0.91,2,,standard,Top Gun II
+2026,Polaris,Indy Adventure 650 - 137,137,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy Adventure 650 - 137,137,1.35,2,,standard,Top Gun II
+2026,Polaris,Indy Adventure S4 PROSTAR - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy SP 650 - 137,137,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy SP S4 Prostar,137,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 650 - 137,137,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 650 - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 650 - 137,137,1.6,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 650 DYNAMIX - 137,137,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 650 DYNAMIX - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 650 DYNAMIX - 137,137,1.6,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 - 137,137,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 - 137,137,1.6,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 BOOST - 137,137,1.0,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 BOOST - 137,137,1.35,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 BOOST DYNAMIX- 137,137,1.0,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 BOOST DYNAMIX- 137,137,1.35,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 DYNAMIX - 137,137,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 DYNAMIX - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy VR1 850 DYNAMIX - 137,137,1.6,2,,standard,Top Gun II
+2026,Polaris,Indy XC 650 - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy XC 850 - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy XC S4 PROSTAR - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 650 - 129,129,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 650 - 129,129,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 650 - 129,129,1.6,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 650 - 137,137,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 650 - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 650 - 137,137,1.6,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 9R - 129,129,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 9R - 129,129,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 9R - 129,129,1.6,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 9R - 137,137,1.25,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 9R - 137,137,1.352,2,,standard,Top Gun II
+2026,Polaris,Indy XCR 9R - 137,137,1.6,2,,standard,Top Gun II
+2026,Polaris,Switchback Assault - 850,146,1.35,2,,standard,Top Gun II
+2026,Polaris,Switchback Assault - 850,146,1.5,2,,standard,Top Gun II
+2026,Polaris,Switchback Assault - 850,146,1.6,2,,standard,Top Gun II
+2026,Polaris,Switchback Assault - 850 BOOST,146,1.35,2,,standard,Top Gun II
+2026,Polaris,Switchback Assault - 9R,146,1.35,2,,standard,Top Gun II
+2026,Polaris,Switchback Assault - 9R,146,1.5,2,,standard,Top Gun II
+2026,Polaris,Switchback Assault - 9R,146,1.6,2,,standard,Top Gun II
+2026,Polaris,Switchback SP - 650,146,1.6,2,,standard,Top Gun II
+2026,Polaris,Switchback Sport 550 - 144,144,1.352,2,,standard,Top Gun II
+2026,Polaris,Switchback XC - 650,146,1.352,2,,standard,Top Gun II
+2026,Polaris,Switchback XC - 650,146,1.6,2,,standard,Top Gun II
+2026,Polaris,Switchback XC - 850,146,1.352,2,,standard,Top Gun II
+2026,Polaris,Switchback XC - 850,146,1.6,2,,standard,Top Gun II
+2026,Polaris,Titan Adventure - 650,155,1.5,2,,standard,Top Gun II
+2026,Polaris,Titan Adventure - S4 Prostar,155,1.5,2,,standard,Top Gun II
+2026,Polaris,Titan Adventure Ultimate - 850,155,1.5,2,,standard,Top Gun II
+2026,Polaris,Titan Adventure Ultimate - 850,155,1.8,2,,standard,Top Gun II
+2026,Polaris,Titan Adventure Ultimate - S4 Prostar,155,1.5,2,,standard,Top Gun II
+2026,Polaris,Titan Adventure Ultimate - S4 Prostar,155,1.8,2,,standard,Top Gun II
+2026,Polaris,Titan SP - 650,155,1.5,2,,standard,Top Gun II
+2026,Polaris,Voyage Ultimate - 650,155,1.6,2,,standard,Top Gun II
+2026,Polaris,Voyager 550 - 144,144,1.352,2,,standard,Top Gun II
+2026,Polaris,Voyager 550 - 155,155,1.6,2,,standard,Top Gun II
+2026,Polaris,Voyager 550 Adventure - 144,144,1.352,2,,standard,Top Gun II
+2026,Polaris,Voyager LXT 550 - 144,144,1.0,2,,standard,Top Gun II
+2026,Polaris,Voyager LXT 550 Northstar Edition - 144,144,1.352,2,,standard,Top Gun II
+2026,Polaris,Voyager SP 650 - 146,146,1.6,2,,standard,Top Gun II
+2026,Polaris,Voyager SP 650 - 155,155,1.6,2,,standard,Top Gun II
+2026,Polaris,Voyager SP S4 Prostar - 146,146,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy Adventure 650 - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy Adventure 650 - 137,137,1.35,2,,standard,Top Gun II
+2027,Polaris,Indy Adventure S4 PROSTAR - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy SP 650 - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy SP S4 Prostar,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 650 - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 650 - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 650 - 137,137,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 650 DYNAMIX - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 650 DYNAMIX - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 650 DYNAMIX - 137,137,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 - 137,137,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 BOOST - 137,137,1.0,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 BOOST - 137,137,1.35,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 BOOST DYNAMIX- 137,137,1.0,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 BOOST DYNAMIX- 137,137,1.35,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 DYNAMIX - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 DYNAMIX - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 850 DYNAMIX - 137,137,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 9R - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 9R - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 9R - 137,137,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 9R DYNAMIX - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 9R DYNAMIX - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy VR1 9R DYNAMIX - 137,137,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy XC 650 - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy XC 850 - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy XC S4 PROSTAR - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 650 - 129,129,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 650 - 129,129,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 650 - 129,129,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 650 - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 650 - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 650 - 137,137,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 9R - 129,129,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 9R - 129,129,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 9R - 129,129,1.6,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 9R - 137,137,1.25,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 9R - 137,137,1.352,2,,standard,Top Gun II
+2027,Polaris,Indy XCR 9R - 137,137,1.6,2,,standard,Top Gun II
+2027,Polaris,Switchback Assault - 850,146,1.35,2,,standard,Top Gun II
+2027,Polaris,Switchback Assault - 850,146,1.5,2,,standard,Top Gun II
+2027,Polaris,Switchback Assault - 850,146,1.6,2,,standard,Top Gun II
+2027,Polaris,Switchback Assault - 850 BOOST,146,1.35,2,,standard,Top Gun II
+2027,Polaris,Switchback Assault - 9R,146,1.35,2,,standard,Top Gun II
+2027,Polaris,Switchback Assault - 9R,146,1.5,2,,standard,Top Gun II
+2027,Polaris,Switchback Assault - 9R,146,1.6,2,,standard,Top Gun II
+2027,Polaris,Switchback SP - 650,146,1.6,2,,standard,Top Gun II
+2027,Polaris,Switchback XC - 650,146,1.352,2,,standard,Top Gun II
+2027,Polaris,Switchback XC - 650,146,1.6,2,,standard,Top Gun II
+2027,Polaris,Switchback XC - 850,146,1.352,2,,standard,Top Gun II
+2027,Polaris,Switchback XC - 850,146,1.6,2,,standard,Top Gun II
+2027,Polaris,Titan Adventure - 650,155,1.5,2,,standard,Top Gun II
+2027,Polaris,Titan Adventure - S4 Prostar,155,1.5,2,,standard,Top Gun II
+2027,Polaris,Titan Adventure Ultimate - 850,155,1.5,2,,standard,Top Gun II
+2027,Polaris,Titan Adventure Ultimate - 850,155,1.8,2,,standard,Top Gun II
+2027,Polaris,Titan Adventure Ultimate - S4 Prostar,155,1.5,2,,standard,Top Gun II
+2027,Polaris,Titan Adventure Ultimate - S4 Prostar,155,1.8,2,,standard,Top Gun II
+2027,Polaris,Titan SP - 650,155,1.5,2,,standard,Top Gun II
+2027,Polaris,Voyage Adventure Ultimate - 650,155,1.6,2,,standard,Top Gun II
+2027,Polaris,Voyage Adventure Ultimate - S4,155,1.6,2,,standard,Top Gun II
+2027,Polaris,Voyager Adventure 650 - 146,155,1.6,2,,standard,Top Gun II
+2027,Polaris,Voyager Adventure S4 - 146,155,1.6,2,,standard,Top Gun II
+2027,Polaris,Voyager SP 650 - 155,155,1.6,2,,standard,Top Gun II
+2027,Polaris,Voyager SP S4 Prostar - 155,155,1.6,2,,standard,Top Gun II
+2001,Ski-Doo,FORMULA FAN 380,121,0.72,2,,standard,Top Gun II
+2001,Ski-Doo,FORMULA FAN 500,121,0.72,2,,standard,Top Gun II
+2001,Ski-Doo,FORMULA GS 700,121,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,FORMULA STD 500,121,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,FORMULA STD 600,121,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,GRAND TOURING FAN 380,136,0.72,2,,standard,Top Gun II
+2001,Ski-Doo,GRAND TOURING FAN 500,136,0.72,2,,standard,Top Gun II
+2001,Ski-Doo,GRAND TOURING GS 700,136,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,GRAND TOURING GS 800,136,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,GRAND TOURING STD 500,136,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,GRAND TOURING STD 600,136,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,MACH I,121,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,MACH Z,121,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,MXZ 380 FAN,121,0.72,2,,standard,Top Gun II
+2001,Ski-Doo,MXZ 440 FAN,121,0.72,2,,standard,Top Gun II
+2001,Ski-Doo,MXZ 500 FAN,121,0.72,2,,standard,Top Gun II
+2001,Ski-Doo,MXZ 500 TRAIL/STD,121,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,MXZ 600 TRAIL/STD,121,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,MXZ 700 TRAIL/STD,121,0.88,2,,standard,Top Gun II
+2001,Ski-Doo,MXZX 600,121,1.0,2,,standard,Top Gun II
+2001,Ski-Doo,MXZX 700,121,1.0,2,,standard,Top Gun II
+2001,Ski-Doo,MXZX 800,121,1.0,2,,standard,Top Gun II
+2002,Ski-Doo,GRAND TOURING FAN 380,136,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,GRAND TOURING FAN 500,136,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,GRAND TOURING GS 600,136,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,GRAND TOURING GS 700,136,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,GRAND TOURING SE 600,136,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,GRAND TOURING SE 800,136,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,GRAND TOURING SPORT 500,136,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,GRAND TOURING SPORT 600,136,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,GRAND TOURING SPORT 700,136,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,LEGEND 380,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,LEGEND 500,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,LEGEND 500 FAN,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,LEGEND SPORT/GS600,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,LEGEND SPORT/GS700,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,MACH Z,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,MXZ 380 FAN,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,MXZ 500 FAN,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,MXZ 500 TRAIL/SPORT,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,MXZ 600 TRAIL/SPORT,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,MXZ 700 TRAIL/SPORT,121,0.88,2,,standard,Top Gun II
+2002,Ski-Doo,MXZ RENEGADE 600,136,1.25,2,,standard,Top Gun II
+2002,Ski-Doo,MXZ RENEGADE 700,136,1.25,2,,standard,Top Gun II
+2002,Ski-Doo,MXZX 600,121,1.0,2,,standard,Top Gun II
+2002,Ski-Doo,MXZX 700,121,1.0,2,,standard,Top Gun II
+2002,Ski-Doo,MXZX 800,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,GRAND TOURING 1000,136,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,GRAND TOURING 380,136,0.72,2,,standard,Top Gun II
+2003,Ski-Doo,GRAND TOURING 550,136,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,GRAND TOURING 600,136,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,GRAND TOURING 700,136,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,GRAND TOURING 800,136,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,GT SPORT 500,136,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,GT SPORT 600,136,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,GT SPORT 700,136,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,LEGEND 1000,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,LEGEND 380,121,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,LEGEND 500,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,LEGEND 550,121,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,LEGEND 600,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,LEGEND 700,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,LEGEND 800,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,MACH Z,121,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,MXZ 380,121,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,MXZ 550,121,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,MXZ AD 500,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,MXZ AD 600,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,MXZ AD 700,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,MXZ AD 800,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,MXZ TRAIL 500,121,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,MXZ TRAIL 600,121,0.88,2,,standard,Top Gun II
+2003,Ski-Doo,RENEGADE 600,136,1.25,2,,standard,Top Gun II
+2003,Ski-Doo,RENEGADE 800,136,1.25,2,,standard,Top Gun II
+2003,Ski-Doo,REV 600,121,1.0,2,,standard,Top Gun II
+2003,Ski-Doo,REV 800,121,1.0,2,,standard,Top Gun II
+2004,Ski-Doo,GSX LIMITED 800,121,1.0,2,,standard,Top Gun II
+2004,Ski-Doo,GSX SPORT 500,121,1.0,2,,standard,Top Gun II
+2004,Ski-Doo,GSX SPORT/LIMITED 600,121,1.0,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND 380 FAN,121,0.72,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND 550 FAN,121,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND GT 380 FAN,136,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND GT 550 FAN,136,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND GT SE 800,136,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND GT SPORT 500,136,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND GT SPORT/SE 1000,136,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND GT SPORT/SE 600,136,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND GT SPORT/SE 700,136,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND SE 800,121,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND SPORT 500,121,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND SPORT/SE 1000,121,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND SPORT/SE 600,121,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,LEGEND SPORT/SE 700,121,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,MXZ 380 FAN,121,0.725,2,,standard,Top Gun II
+2004,Ski-Doo,MXZ 550 FAN,121,0.88,2,,standard,Top Gun II
+2004,Ski-Doo,MXZ AD 500,121,1.0,2,,standard,Top Gun II
+2004,Ski-Doo,MXZ AD 600,121,1.0,2,,standard,Top Gun II
+2004,Ski-Doo,MXZ AD 800,121,1.0,2,,standard,Top Gun II
+2004,Ski-Doo,MXZ TRAIL 500,121,1.0,2,,standard,Top Gun II
+2004,Ski-Doo,MXZ TRAIL 600,121,1.0,2,,standard,Top Gun II
+2005,Ski-Doo,GSX LIMITED 800,121,1.0,2,,standard,Top Gun II
+2005,Ski-Doo,GSX SPORT 500,121,1.0,2,,standard,Top Gun II
+2005,Ski-Doo,GSX SPORT/LIMITED 600,121,1.0,2,,standard,Top Gun II
+2005,Ski-Doo,GTX 380,136,0.72,2,,standard,Top Gun II
+2005,Ski-Doo,GTX 500,136,0.88,2,,standard,Top Gun II
+2005,Ski-Doo,GTX 550,136,0.88,2,,standard,Top Gun II
+2005,Ski-Doo,GTX 800,136,0.88,2,,standard,Top Gun II
+2005,Ski-Doo,GTX/LIMITED 600,136,0.88,2,,standard,Top Gun II
+2005,Ski-Doo,LEGEND GT/SE,136,0.88,2,,standard,Top Gun II
+2005,Ski-Doo,LEGEND SPORT/SE 1000,121,0.88,2,,standard,Top Gun II
+2005,Ski-Doo,MACH Z,121,1.0,2,,standard,Top Gun II
+2005,Ski-Doo,MXZ 380 FAN,121,0.725,2,,standard,Top Gun II
+2005,Ski-Doo,MXZ 550 FAN,121,0.88,2,,standard,Top Gun II
+2005,Ski-Doo,MXZ AD 500/TRAIL,121,1.0,2,,standard,Top Gun II
+2005,Ski-Doo,MXZ AD 600/TRAIL,121,1.0,2,,standard,Top Gun II
+2005,Ski-Doo,MXZ AD 800,121,1.0,2,,standard,Top Gun II
+2005,Ski-Doo,MXZ RENEGADE 600,136,1.25,2,,standard,Top Gun II
+2005,Ski-Doo,MXZ RENEGADE 800,136,1.25,2,,standard,Top Gun II
+2005,Ski-Doo,MXZ TRAIL 500,121,1.0,2,,standard,Top Gun II
+2005,Ski-Doo,MXZ TRAIL 600,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,ADRENALINE 500,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,ADRENALINE 600,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,ADRENALINE 800,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,GSX FAN 380,121,0.725,2,,standard,Top Gun II
+2006,Ski-Doo,GSX FAN 550,121,0.88,2,,standard,Top Gun II
+2006,Ski-Doo,GSX LIMITED 600,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,GSX LIMITED 800,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,GSX SPORT 500,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,GSX SPORT 600,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,GTX FAN 380,136,0.725,2,,standard,Top Gun II
+2006,Ski-Doo,GTX FAN 550,136,0.88,2,,standard,Top Gun II
+2006,Ski-Doo,GTX LIMITED 600,136,0.88,2,,standard,Top Gun II
+2006,Ski-Doo,GTX LIMITED 800,136,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,GTX SPORT 500,136,0.88,2,,standard,Top Gun II
+2006,Ski-Doo,GTX SPORT 600,136,0.88,2,,standard,Top Gun II
+2006,Ski-Doo,MACH Z,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,MXZ 550X,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,MXZ FAN 380,121,0.725,2,,standard,Top Gun II
+2006,Ski-Doo,MXZ FAN 550,121,0.88,2,,standard,Top Gun II
+2006,Ski-Doo,MXZ TRAIL 500,121,1.0,2,,standard,Top Gun II
+2006,Ski-Doo,RENEGADE 600,136,1.25,2,,standard,Top Gun II
+2006,Ski-Doo,RENEGADE 800,136,1.25,2,,standard,Top Gun II
+2007,Ski-Doo,ADRENALINE 500,121,1.0,2,,standard,Top Gun II
+2007,Ski-Doo,ADRENALINE 600,121,1.0,2,,standard,Top Gun II
+2007,Ski-Doo,ADRENALINE 800,121,1.0,2,,standard,Top Gun II
+2007,Ski-Doo,FREESTYLE BACKCOUNTRY,136,1.25,2,,standard,Top Gun II
+2007,Ski-Doo,FREESTYLE PARK,121,1.25,2,,standard,Top Gun II
+2007,Ski-Doo,GSX FAN 550,121,0.88,2,,standard,Top Gun II
+2007,Ski-Doo,GSX LIMITED 600,121,1.0,2,,standard,Top Gun II
+2007,Ski-Doo,GSX LIMITED 800,121,1.0,2,,standard,Top Gun II
+2007,Ski-Doo,GSX SPORT 550SS,121,1.0,2,,standard,Top Gun II
+2007,Ski-Doo,GSX SPORT 600,121,1.0,2,,standard,Top Gun II
+2007,Ski-Doo,GTX FAN 550,136,0.88,2,,standard,Top Gun II
+2007,Ski-Doo,GTX LIMITED 600,136,0.88,2,,standard,Top Gun II
+2007,Ski-Doo,GTX LIMITED 800,136,0.88,2,,standard,Top Gun II
+2007,Ski-Doo,GTX SPORT 500SS,136,0.88,2,,standard,Top Gun II
+2007,Ski-Doo,GTX SPORT 600,136,0.88,2,,standard,Top Gun II
+2007,Ski-Doo,LEGEND TOURING,136,0.88,2,,standard,Top Gun II
+2007,Ski-Doo,LEGEND TRAIL,121,0.88,2,,standard,Top Gun II
+2007,Ski-Doo,MACH Z,121,1.0,2,,standard,Top Gun II
+2007,Ski-Doo,MXZ 550X,121,1.0,2,,standard,Top Gun II
+2007,Ski-Doo,MXZ BLIZZARD,121,1.25,2,,standard,Top Gun II
+2007,Ski-Doo,MXZ FAN 550,121,0.88,2,,standard,Top Gun II
+2007,Ski-Doo,MXZ TRAIL,121,1.0,2,,standard,Top Gun II
+2008,Ski-Doo,ADRENALINE 600,120,1.0,1,,single-ply,Top Gun SP
+2008,Ski-Doo,ADRENALINE 800,120,1.0,1,,single-ply,Top Gun SP
+2008,Ski-Doo,FREESTYLE BACK COUNTRY,136,1.25,2,,standard,Top Gun II
+2008,Ski-Doo,FREESTYLE PARK,121,1.25,2,,standard,Top Gun II
+2008,Ski-Doo,GSX FAN 550,121,0.88,2,,standard,Top Gun II
+2008,Ski-Doo,GSX LIMITED 600,120,1.0,1,,single-ply,Top Gun SP
+2008,Ski-Doo,GSX LIMITED 800,120,1.0,1,,single-ply,Top Gun SP
+2008,Ski-Doo,GSX SPORT 500SS,120,1.0,1,,single-ply,Top Gun SP
+2008,Ski-Doo,GTX FAN 550,136,0.88,2,,standard,Top Gun II
+2008,Ski-Doo,GTX LIMITED 600,136,0.88,2,,standard,Top Gun II
+2008,Ski-Doo,GTX SPORT 600,136,0.88,2,,standard,Top Gun II
+2008,Ski-Doo,LEGEND TOURING,136,0.88,2,,standard,Top Gun II
+2008,Ski-Doo,MXZ 550X,121,1.25,2,,standard,Top Gun II
+2008,Ski-Doo,MXZ FAN 550,121,0.88,2,,standard,Top Gun II
+2008,Ski-Doo,MXZ TNT,120,1.0,1,,single-ply,Top Gun SP
+2008,Ski-Doo,MXZ TRAIL,120,1.0,1,,single-ply,Top Gun SP
+2008,Ski-Doo,MXZ X 600,120,1.25,1,,single-ply,Top Gun SP
+2008,Ski-Doo,MXZ X 800,120,1.25,1,,single-ply,Top Gun SP
+2008,Ski-Doo,RENEGADE/X 600,137,1.25,1,,single-ply,Top Gun SP
+2008,Ski-Doo,RENEGADE/X 800,137,1.25,1,,single-ply,Top Gun SP
+2009,Ski-Doo,ADRENALINE 600,120,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,ADRENALINE 800,120,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,FREESTYLE BACK COUNTRY,136,1.25,2,,standard,Top Gun II
+2009,Ski-Doo,GSX FAN 550,121,0.88,2,,standard,Top Gun II
+2009,Ski-Doo,GSX LIMITED 4-TEC,120,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,GSX LIMITED 600,120,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,GSX SPORT 500SS,120,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,GTX FAN 550,136,1.25,2,,standard,Top Gun II
+2009,Ski-Doo,GTX LE 600,137,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,GTX SPORT 500,137,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,GTX/LE/SE 4-TEC,137,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,LEGAND TOURING,136,0.88,2,,standard,Top Gun II
+2009,Ski-Doo,MXZ 550X,121,1.25,2,,standard,Top Gun II
+2009,Ski-Doo,MXZ TNT 4-TEC,120,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,MXZ TRAIL,120,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,MXZ X 4-TEC,120,1.25,1,,single-ply,Top Gun SP
+2009,Ski-Doo,MXZ X 600,120,1.25,1,,single-ply,Top Gun SP
+2009,Ski-Doo,MXZ X 800,120,1.25,1,,single-ply,Top Gun SP
+2009,Ski-Doo,MXZTNT,120,1.0,1,,single-ply,Top Gun SP
+2009,Ski-Doo,RENEGADE 4-TEC,137,1.25,1,,single-ply,Top Gun SP
+2009,Ski-Doo,RENEGADE 600/X,137,1.25,1,,single-ply,Top Gun SP
+2009,Ski-Doo,RENEGADE 800/X,137,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,ADRENALINE 600,120,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,ADRENALINE 800,120,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,GRAND TOURING 4-TEC,137,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,GRAND TOURING LE 600,137,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,GRAND TOURING SPORT 550,137,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,GRAND TOURING SPORT 600,137,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,GSX 4-TEC LE/SE,120,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,GSX 600 LE,120,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,GSX FAN 550,120,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,GSX SPORT 600,120,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,MXZ SPORT,120,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,MXZ TNT 4-TEC,120,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,MXZ TNT 550F,120,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,MXZ TNT 600,120,1.0,1,,single-ply,Top Gun SP
+2010,Ski-Doo,MXZ X 4-TEC,120,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,MXZ X 600,120,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,MXZ X 800,120,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,MXZ X-RS 600,120,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,MXZ X-RS 800,120,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,RENEGADE 4-TEC,137,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,RENEGADE 600/X,137,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,RENEGADE 800/X,137,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,RENEGADE ADRENALINE 600,137,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,RENEGADE ADRENALINE 800,137,1.25,1,,single-ply,Top Gun SP
+2010,Ski-Doo,RENEGADE SPORT,137,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,GRAND TOURING 4 TEC/SE/LE,137,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,GRAND TOURING LE 600,137,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,GRAND TOURING SPORT 550,137,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,GRAND TOURING SPORT 600,137,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,GRAND TOURING SPORT 600 ACE,120,0.75,2,,standard,Top Gun II
+2011,Ski-Doo,GSX 4-TEC LE/SE,120,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,GSX 600 LE,120,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ 4-TEC,120,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ 600,120,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ SPORT 550,120,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ SPORT 600,120,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ SPORT 600 ACE,120,0.75,2,,standard,Top Gun II
+2011,Ski-Doo,MXZ TNT 4-TEC,120,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ TNT 550,120,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ TNT 600 ACE,120,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ TNT 800,120,1.0,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ X 600,120,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ X 800,120,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ X-RS 600,120,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,MXZ X-RS 800,120,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,RENEGADE 4-TEC/X,137,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,RENEGADE 600/X,137,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,RENEGADE 800/X/SP,137,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,RENEGADE ADRENALINE 600,137,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,RENEGADE ADRENALINE 800,137,1.25,1,,single-ply,Top Gun SP
+2011,Ski-Doo,RENEGADE SPORT/ACE,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GRAND TOURING 4 TEC/SE/LE,137,1.0,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GRAND TOURING 600 ACE,137,1.0,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GRAND TOURING LE 600,137,1.0,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GRAND TOURING SPORT 550,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GRAND TOURING SPORT 600,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GSX 4-TEC,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GSX 4-TEC LE,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GSX 600,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GSX 600 LE,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,GSX 800,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ SPORT 550,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ SPORT 600,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ SPORT 600 ACE,120,1.0,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ TNT 4-TEC,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ TNT 550,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ TNT 600,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ TNT 600 ACE,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ TNT 800,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ X 4-TEC,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ X 600,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ X 800,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ X-RS 600,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,MXZ X-RS 800,120,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,RENEGADE 4-TEC/X,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,RENEGADE 600X/XP,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,RENEGADE 800X/XP,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,RENEGADE ADRENALINE 600,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,RENEGADE ADRENALINE 800,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,RENEGADE ADRENALINE H-TEC,137,1.25,1,,single-ply,Top Gun SP
+2012,Ski-Doo,RENEGADE SPORT/ACE,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GRAND TOURING 4 TEC/SE/LE,137,1.0,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GRAND TOURING 600 ACE,137,1.0,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GRAND TOURING LE 600,137,1.0,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GRAND TOURING SPORT 550,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GRAND TOURING SPORT 600,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GSX 4-TEC LE,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GSX 4-TEC SE,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GSX 600 LE,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GSX 600 SE,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,GSX 800 SE,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ SPORT 550,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ SPORT 600,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ SPORT 600 ACE,120,1.0,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ TNT 4-TEC,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ TNT 600,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ TNT 800,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ X 4-TEC,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ X 600,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ X 800,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ X-RS 600,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,MXZ X-RS 800,120,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,RENEGADE 4-TEC/X,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,RENEGADE 600/XP/XS,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,RENEGADE 800/XP/XS,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,RENEGADE ADRENALINE 4-TEC,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,RENEGADE ADRENALINE 600,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,RENEGADE ADRENALINE 800,137,1.25,1,,single-ply,Top Gun SP
+2013,Ski-Doo,RENEGADE SPORT/ACE,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GRAND TOURING 4 TEC/SE/LE,137,1.0,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GRAND TOURING 600 ACE SPORT,137,1.0,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GRAND TOURING 900 ACE,137,1.0,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GRAND TOURING LE 600,137,1.0,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GRAND TOURING SPORT 550,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GRAND TOURING SPORT 600,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GSX 4-TEC LE,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GSX 4-TEC SE,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GSX 600 LE,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GSX 600 SE,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GSX 800 SE,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,GSX 900 ACE LE,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ SPORT 550,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ SPORT 600,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ SPORT 600 ACE,120,1.0,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ TNT 4-TEC/X,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ TNT 600,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ TNT 800,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ TNT 900 ACE,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ X 600,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ X 800,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ X-RS 600,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,MXZ X-RS 800,120,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,RENEGADE 4-TEC/X,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,RENEGADE 600/X,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,RENEGADE 800/X,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,RENEGADE ADRENALINE 4-TEC,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,RENEGADE ADRENALINE 600,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,RENEGADE ADRENALINE 800,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,RENEGADE ADRENALINE 900,137,1.25,1,,single-ply,Top Gun SP
+2014,Ski-Doo,RENEGADE SPORT /550 ACE,137,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,1200 MXZ X-RS 600 HO / 800 R,120,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Expedition SE / LE 600 HO 900 ACE 1200,154,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Expedition Sport 550F / 600 ACE / 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2015,Ski-Doo,GSX LE 600HO / 900ACE / 1200,120,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,GSX SE 600 HO / 800R / 1200,137,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Grand Touring SE / 600 HO / 900 ACE / 1200 LE,137,1.0,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Grand Touring Sport 550 Fan / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,MXZ Iron Dog 600,128,1.25,2,,standard,Top Gun II
+2015,Ski-Doo,MXZ Iron Dog 800R,128,1.25,2,,standard,Top Gun II
+2015,Ski-Doo,MXZ Sport 600 Carb / 600 ACE,120,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,MXZ TNT 600 HO / 800R / 900ACE /,120,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,MXZ X 600HO / 800R / 1200,120,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Renegade Adrenaline 600 / 1200,137,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Renegade Adrenaline 800 R / 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Renegade Sport 600 Carb / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Renegade X 600 / 800 R / 1200,137,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Renegade X-RS 800 R,137,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Renegade X-RS 800 R,137,1.5,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Skandic SWT 600 HO / 900 ACE,156,1.25,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Skandic WT 550F/ 600 HO / 600 & 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Tundra LT 550F / 600 ACE ACE,154,1.5,1,,single-ply,Top Gun SP
+2015,Ski-Doo,Tundra Sport 550F / 600,137,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Expedition SE / LE 600 HO / 900 ACE / 1200,154,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Expedition Sport 550F / 600 ACE / 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Grand Touring SE 1200,137,1.0,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Grand Touring Sport 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,MXZ Blizzard 600 HO / 800 R / 900ACE / 1200,129,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,MXZ Sport 600 Carb / 600 ACE,120,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,MXZ TNT 600 HO / 800R / 900ACE / 1200,120,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,MXZ X 600HO / 800R / 1200,129,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,MXZ X-RS 600 HO / 800 R,129,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Renegade Adrenaline 600 HO / 1200,137,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Renegade Adrenaline 800 R / 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Renegade BackCountry 600 HO / 800 R,146,1.6,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Renegade BackCountry X 800R,146,1.6,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Renegade Enduro,137,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Renegade Sport 600 Carb / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Renegade X 600 HO / 800 R / 1200,137,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Renegade X-RS 800 R,137,1.5,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Renegade X-RS 800 R,137,1.6,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Skandic SWT 600 HO / 900 ACE,156,1.25,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Skandic WT 550F/ 600 HO / 600 & 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Tundra LT 550F / 600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2016,Ski-Doo,Tundra Sport 550F / 600,137,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Expedition SE / LE 600 HO / 900 ACE / 1200,154,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Expedition Sport 550F / 600 ACE / 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Grand Touring LE 600HO / 900 ACE / 1200,137,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Grand Touring SE 900 ACE / 1200,137,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Grand Touring Sport 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,MXZ Blizzard 600 HO / 800 R / 900ACE / 1200,129,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,MXZ Sport 600 Carb / 600 ACE,120,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,MXZ TNT 600 HO / 850 / 900ACE / 1200,129,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,MXZ X 600HO / 850 / 1200,129,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,MXZ X-RS 800 R,129,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Renegade Adrenaline 600 HO / 900 ACE / 1200,137,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Renegade Adrenaline 850 E-TEC,137,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Renegade BackCountry 600 HO / 800 R,146,1.6,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Renegade BackCountry X 800R,146,1.6,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Renegade Enduro,137,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Renegade Sport 600 Carb / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Renegade X 600 HO / 850 / 1200,137,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Renegade X-RS 800 R,137,1.5,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Renegade X-RS 800 R,137,1.6,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Skandic SWT 600 HO / 900 ACE,156,1.25,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Skandic WT 550F/ 600 HO / 600 & 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Tundra LT 550F / 600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2017,Ski-Doo,Tundra Sport 550F / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Expedition SE / LE 600 HO / 900 ACE / 1200,154,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Expedition Sport 550F / 600 ACE / 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Grand Touring LE 600 HO / 900 ACE / 1200,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Grand Touring SE 900 ACE / 1200,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Grand Touring Sport 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,MXZ Blizzard 600 HO / 850 / 900 ACE / 1200,129,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,MXZ Sport 600 Carb / 600 ACE,120,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,MXZ TNT 600 HO / 850 / 900 ACE / 1200,129,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,MXZ X 600 HO / 850 / 1200,129,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,MXZ X-RS 850,129,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade Adrenaline 600 HO / 900 ACE / 1200,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade Adrenaline 850 E-TEC,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade BackCountry 600 HO / 850,146,1.6,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade BackCountry X 850,146,1.6,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade Enduro,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade Sport 600 Carb / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade X 600 HO / 850 / 1200,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade X-RS 850,137,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade X-RS 850,137,1.5,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Renegade X-RS 850,137,1.6,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Skandic SWT 600 HO / 900 ACE,156,1.25,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Skandic WT 550F/ 600 HO / 600 & 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Tundra LT 550F / 600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2018,Ski-Doo,Tundra Sport 550F / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,BackCountry 600R / 850,146,1.6,1,,single-ply,Top Gun SP
+2019,Ski-Doo,BackCountry XRS 850 / X 850,146,1.6,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Expedition SE / LE 600 HO / 900 ACE / 1200,154,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Expedition SWT 900 ACE,156,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Expedition Sport 550F / 600 ACE / 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2019,Ski-Doo,MXZ 600 Sport,120,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,MXZ 600R Blizzard / TNT,129,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,MXZ 600R XRS / X,129,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,MXZ 600R XRS / X,129,1.6,1,,single-ply,Top Gun SP
+2019,Ski-Doo,MXZ 850 Blizzard / TNT,129,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,MXZ 850 XRS / X,129,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,MXZ 850 XRS / X,129,1.5,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade Adrenaline 600R / 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade Adrenaline 900 ACE Turbo/ 850 E- Tec,137,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade Enduro 900 ACE Turbo / 850,137,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade Enduro 900 ACE/ 600R,137,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade Sport 600 Carb / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade X 600R,137,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade X 600R,137,1.6,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade X 850 / 900T,137,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade X 850 / 900T,137,1.6,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade X-RS 850 / 900T ACE,137,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Renegade X-RS 850 / 900T ACE,137,1.6,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Skandic SWT 600 HO / 900 ACE,156,1.25,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Skandic WT 550F/ 600 HO / 600 & 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Tundra LT 550F / 600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2019,Ski-Doo,Tundra Sport 550F / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,BackCountry 600R,146,1.6,1,,single-ply,Top Gun SP
+2020,Ski-Doo,BackCountry 850 ETEC X / X-RS,146,1.6,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Expedition Sport 550F / 600 ACE / 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2020,Ski-Doo,MXZ 600 Sport,120,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,MXZ 600R TNT,129,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,MXZ 600R X / XRS,129,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,MXZ 600R X / XRS,129,1.5,1,,single-ply,Top Gun SP
+2020,Ski-Doo,MXZ 850 E-TEC TNT,129,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,MXZ 850 E-TEC X / XRS,129,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,MXZ 850 E-TEC X / XRS,129,1.5,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 600R Adrenaline / Enduro / X,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 600R X,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 600R X,137,1.5,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 600R X,137,1.6,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 850 ETEC Adrenaline/Enduro,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 850 ETEC X,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 850 ETEC X,137,1.5,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 900 ACE Adrenaline / Enduro,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 900 Turbo / 850 ETEC X-RS,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 900 Turbo / 850 ETEC X-RS,137,1.5,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 900 Turbo Adrenaline /Enduro,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 900 Turbo X,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade 900 Turbo X,137,1.5,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Renegade Sport 600 Carb / 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Skandic SWT 600 HO / 900 ACE,156,1.25,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Skandic WT 550F/ 600 HO / 600 & 900 ACE,154,1.5,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Tundra LT 550F / 600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2020,Ski-Doo,Tundra Sport 550F / 600 ACE,137,1.25,2,,standard,Top Gun II
+2021,Ski-Doo,600 BACKCOUNTRY,146,1.6,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 BACKCOUNTRY SPORT,146,1.6,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 MXZ SPORT,129,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 MXZ TNT,129,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 MXZ X,129,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 MXZ X,129,1.5,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 MXZ XRS,129,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 MXZ XRS,129,1.5,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 RENEGADE X,137,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 RENEGADE X,137,1.5,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 RENEGADE X,137,1.6,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600 SKANDIC SPORT,154,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600/600 ACE RENEGADE SPORT,137,1.352,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600/600 ACE TUNDRA LT,154,1.5,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600/600 ACE TUNDRA SPORT,146,1.6,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600/600 ACE/900 ACE EXPEDITION SPORT,154,1.5,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600/600 ACE/900 ACE SKANDIC WT,154,1.5,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600/900 ACE RENEGADE ADRENALINE,137,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,600/900 ACE RENEGADE ENDURO,137,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850 BACKCOUNTRY,146,1.6,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850 BACKCOUNTRY X,146,1.6,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850 Backcountry XRS 146,146,1.6,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850 MXZ TNT,129,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850 MXZ X,129,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850 MXZ X,129,1.5,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850 MXZ XRS,129,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850 MXZ XRS,129,1.5,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850/900T RENEGADE ADRENALINE,137,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850/900T RENEGADE ENDURO,137,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850/900T RENEGADE X,137,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850/900T RENEGADE X,137,1.5,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850/900T RENEGADE XRS,137,1.25,1,,single-ply,Top Gun SP
+2021,Ski-Doo,850/900T RENEGADE XRS,137,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Backcountry -600,146,1.6,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Backcountry -850,146,1.6,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Backcountry Sport 600,146,1.35,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Backcountry X - 850,146,1.6,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Backcountry XRS - 850,146,1.6,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Expedition Sport,154,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ Sport 600,129,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ TNT - 600,129,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ TNT - 850,129,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ X - 600,129,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ X - 600,129,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ X - 850,129,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ X - 850,129,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ XRS - 600,129,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ XRS - 600,129,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ XRS - 850,129,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,MXZ XRS - 850,129,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Mach Z,137,1.25,2,,standard,Top Gun II
+2022,Ski-Doo,Renegade Adrenaline - 600,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Adrenaline - 850,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Adrenaline - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Adrenaline - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Adrenaline - 900T R,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Enduro - 600,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Enduro - 850,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Enduro - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Enduro - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Enduro - 900T R,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade Sport - 600/600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade X - 600,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade X - 600,137,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade X - 850,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade X - 850,137,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade X - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade X - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade XRS - 850,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade XRS - 850,137,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Renegade XRS Comp PKG - 600,137,1.25,2,,standard,Top Gun II
+2022,Ski-Doo,Skandic Sport,154,1.25,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Tundra LT,154,1.5,1,,single-ply,Top Gun SP
+2022,Ski-Doo,Tundra Sport,146,1.6,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Backcountry - 600,146,1.6,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Backcountry - 850,146,1.6,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Backcountry Sport - 600,146,1.35,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Backcountry X - 850,146,1.6,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Backcountry XRS - 850,146,1.6,1,,single-ply,Top Gun SP
+2023,Ski-Doo,MXZ Blizzard - 600,129,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,MXZ Blizzard - 850,129,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,MXZ Neo/Neo+,120,1.0,1,,single-ply,Top Gun SP
+2023,Ski-Doo,MXZ Neo/Neo+,120,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,MXZ Sport 600,129,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,MXZ XRS - 600,129,1.5,1,,single-ply,Top Gun SP
+2023,Ski-Doo,MXZ XRS - 850,129,1.5,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Adrenaline - 600,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Adrenaline - 850,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Adrenaline - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Adrenaline - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Adrenaline - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Enduro - 600,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Enduro - 850,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Enduro - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Enduro - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Enduro - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade Sport - 600/600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade X - 600,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade X - 600,137,1.5,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade X - 850,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade X - 850,137,1.5,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade X - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade X - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade XRS - 850,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade XRS - 850,137,1.5,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Renegade XRS Comp PKG - 600,137,1.25,2,,standard,Top Gun II
+2023,Ski-Doo,Tundra LT -600/600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2023,Ski-Doo,Tundra Sport - 600/600 ACE,146,1.6,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Backcountry Adrenaline - 600,146,1.6,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Backcountry Adrenaline - 850,146,1.6,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Backcountry Sport - 600,146,1.6,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Backcountry X - 850,146,1.6,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Backcountry XRS - 850,146,1.6,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Adreanaline 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Adreanaline 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Adreanaline Blizzard 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Adreanaline Blizzard 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Adrenaline 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Adrenaline 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Adrenaline Blizzard 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Adrenaline Blizzard 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Neo,120,1.0,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Neo+,120,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Sport 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ Sport 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ X 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ X 129 - 600,129,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ X 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ X 129 - 850,129,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ X 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ X 137 - 600,137,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ X 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ X 137 - 850,137,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ XRS 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ XRS 129 - 600,129,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ XRS 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ XRS 129 - 850,129,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ XRS 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ XRS 137 - 600,137,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ XRS 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ XRS 137 - 850,137,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,MXZ XRS Comp PKG - 600,137,1.25,2,,standard,Top Gun II
+2024,Ski-Doo,MXZ XRS Comp PKG - 850 Turbo,137,1.25,2,,standard,Top Gun II
+2024,Ski-Doo,Renegade Adrenaline - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade Adrenaline - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade Adrenaline - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade Enduro - 600,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade Enduro - 850,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade Enduro - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade Enduro - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade Enduro - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade Sport - 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade X - 900 Turbo (130hp),137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade X - 900 Turbo (130hp),137,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade X - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade X - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Tundra LT -600/600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2024,Ski-Doo,Tundra Sport - 600/600 ACE,146,1.6,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Backcountry Adrenaline - 600,146,1.6,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Backcountry Adrenaline - 850,146,1.6,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Backcountry Sport - 600,146,1.6,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Backcountry X - 850,146,1.6,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Backcountry XRS - 850,146,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Backcountry XRS - 850,146,1.6,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Backcountry XRS - 850 Turbo,146,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Backcountry XRS - 850 Turbo,146,1.6,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Adreanaline 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Adreanaline 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Adreanaline Blizzard 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Adreanaline Blizzard 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Adrenaline 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Adrenaline 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Adrenaline Blizzard 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Adrenaline Blizzard 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Neo,120,1.0,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Neo+,120,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Sport 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ Sport 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ X 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ X 129 - 600,129,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ X 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ X 129 - 850,129,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ X 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ X 137 - 600,137,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ X 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ X 137 - 850,137,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ XRS 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ XRS 129 - 600,129,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ XRS 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ XRS 129 - 850,129,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ XRS 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ XRS 137 - 600,137,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ XRS 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ XRS 137 - 850,137,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,MXZ XRS Comp PKG - 600,137,1.25,2,,standard,Top Gun II
+2025,Ski-Doo,MXZ XRS Comp PKG - 850 Turbo,137,1.25,2,,standard,Top Gun II
+2025,Ski-Doo,Renegade Adrenaline - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade Adrenaline - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade Adrenaline - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade Enduro - 600,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade Enduro - 850,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade Enduro - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade Enduro - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade Enduro - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade Sport - 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade X - 900 Turbo (130hp),137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade X - 900 Turbo (130hp),137,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade X - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade X - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Tundra LE -600/600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2025,Ski-Doo,Tundra Sport - 600/600 ACE,146,1.6,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Backcountry Adrenaline - 600,146,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Backcountry Adrenaline - 850,146,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Backcountry Sport - 600,146,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Backcountry X - 850,146,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Backcountry XRS - 850,146,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Backcountry XRS - 850 Turbo,146,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Adreanaline 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Adreanaline 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Adreanaline Blizzard 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Adreanaline Blizzard 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Adrenaline 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Adrenaline 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Adrenaline Blizzard 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Adrenaline Blizzard 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Neo,120,1.0,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Neo+ 120,120,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Sport 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ Sport 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ X 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ X 129 - 600,129,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ X 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ X 129 - 850,129,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ X 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ X 137 - 600,137,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ X 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ X 137 - 850,137,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ XRS 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ XRS 129 - 600,129,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ XRS 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ XRS 129 - 850,129,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ XRS 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ XRS 137 - 600,137,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ XRS 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ XRS 137 - 850,137,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,MXZ XRS Comp PKG - 600,137,1.25,2,,standard,Top Gun II
+2026,Ski-Doo,MXZ XRS Comp PKG - 850 Turbo,137,1.25,2,,standard,Top Gun II
+2026,Ski-Doo,Renegade Adrenaline - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade Adrenaline - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade Adrenaline - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade Enduro - 600,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade Enduro - 850,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade Enduro - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade Enduro - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade Enduro - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade Sport - 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade X - 900 Turbo (130hp),137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade X - 900 Turbo (130hp),137,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade X - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade X - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Tundra LE -600/600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2026,Ski-Doo,Tundra Sport - 600/600 ACE,146,1.6,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Backcountry Adrenaline - 600,146,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Backcountry Adrenaline - 850,146,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Backcountry Sport - 600,146,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Backcountry X - 850,146,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Backcountry XRS - 850,146,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Backcountry XRS - 850 Turbo,146,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Grand Touring LE - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Grand Touring LE - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Grand Touring LE - 900T,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Grand Touring Sport - 600/900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Adreanaline 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Adreanaline 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Adreanaline Blizzard 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Adreanaline Blizzard 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Adrenaline 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Adrenaline 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Adrenaline Blizzard 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Adrenaline Blizzard 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Neo+,120,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Sport 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ Sport 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ X 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ X 129 - 600,129,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ X 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ X 129 - 850,129,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ X 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ X 137 - 600,137,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ X 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ X 137 - 850,137,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS 129 - 600,129,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS 129 - 600,129,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS 129 - 850,129,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS 129 - 850,129,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS 137 - 600,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS 137 - 600,137,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS 137 - 850,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS 137 - 850,137,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS Comp PKG - 600,137,1.25,2,,standard,Top Gun II
+2027,Ski-Doo,MXZ XRS Comp PKG - 850 Turbo,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS Comp PKG - 850 Turbo,137,1.25,2,,standard,Top Gun II
+2027,Ski-Doo,MXZ XRS Comp PKG - 850 Turbo,137,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,MXZ XRS Comp PKG - 850 Turbo,137,1.5,2,,standard,Top Gun II
+2027,Ski-Doo,Renegade Adrenaline - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade Adrenaline - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade Adrenaline - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade Enduro - 600,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade Enduro - 850,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade Enduro - 900 ACE,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade Enduro - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade Enduro - 900T (130hp),137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade Sport - 600 ACE,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade X - 900 Turbo (130hp),137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade X - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade X - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.25,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Renegade XRS - 900 Turbo R,137,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Tundra LE -600/600 ACE,154,1.5,1,,single-ply,Top Gun SP
+2027,Ski-Doo,Tundra Sport - 600/600 ACE,146,1.6,1,,single-ply,Top Gun SP
+2001,Yamaha,PHAZER 500,121,0.91,2,,standard,Top Gun II
+2001,Yamaha,PHAZER 500 DLX,121,0.91,2,,standard,Top Gun II
+2001,Yamaha,SRX,121,0.91,2,,standard,Top Gun II
+2001,Yamaha,SX 500,121,0.91,2,,standard,Top Gun II
+2001,Yamaha,SX 600,121,0.91,2,,standard,Top Gun II
+2001,Yamaha,SX 700,121,0.91,2,,standard,Top Gun II
+2001,Yamaha,VENTURE 500,136,0.75,2,,standard,Top Gun II
+2001,Yamaha,VENTURE 600,136,0.75,2,,standard,Top Gun II
+2001,Yamaha,VENTURE 700,136,0.75,2,,standard,Top Gun II
+2001,Yamaha,VMAX 500 DLX,121,0.91,2,,standard,Top Gun II
+2001,Yamaha,VMAX 600 DLX,121,0.91,2,,standard,Top Gun II
+2001,Yamaha,VMAX 700 DLX,121,0.91,2,,standard,Top Gun II
+2002,Yamaha,SRX,121,0.91,2,,standard,Top Gun II
+2002,Yamaha,SX VIPER 700,121,0.91,2,,standard,Top Gun II
+2002,Yamaha,SX VIPER 700 ER,121,0.91,2,,standard,Top Gun II
+2002,Yamaha,SXR 600,121,0.91,2,,standard,Top Gun II
+2002,Yamaha,VENTURE 600,136,0.75,2,,standard,Top Gun II
+2002,Yamaha,VENTURE 700,136,0.75,2,,standard,Top Gun II
+2002,Yamaha,VMAX 600 ER,121,0.91,2,,standard,Top Gun II
+2002,Yamaha,VMAX 700 ER,121,0.91,2,,standard,Top Gun II
+2003,Yamaha,RXI/ER,121,1.0,2,,standard,Top Gun II
+2003,Yamaha,SX 600,121,0.91,2,,standard,Top Gun II
+2003,Yamaha,SX VIPER/ER,121,1.0,2,,standard,Top Gun II
+2003,Yamaha,VENTURE 600,136,1.0,2,,standard,Top Gun II
+2003,Yamaha,VENTURE 700,136,1.0,2,,standard,Top Gun II
+2003,Yamaha,VMAX 600 ER,121,0.91,2,,standard,Top Gun II
+2004,Yamaha,RX WARRIOR,121,1.25,2,,standard,Top Gun II
+2004,Yamaha,RXI/ER,121,1.25,2,,standard,Top Gun II
+2004,Yamaha,SX VENOM/ER,121,1.0,2,,standard,Top Gun II
+2004,Yamaha,SX VIPER/ER,121,1.0,2,,standard,Top Gun II
+2004,Yamaha,SX VIPER/S,121,1.25,2,,standard,Top Gun II
+2004,Yamaha,VENTURE 600,136,1.0,2,,standard,Top Gun II
+2004,Yamaha,VENTURE 700,136,1.25,2,,standard,Top Gun II
+2005,Yamaha,RS RAGE,136,1.25,2,,standard,Top Gun II
+2005,Yamaha,RS VECTOR/ER,121,1.25,2,,standard,Top Gun II
+2005,Yamaha,RS VENTURE,144,1.25,2,,standard,Top Gun II
+2005,Yamaha,RX WARRIOR,136,1.25,2,,standard,Top Gun II
+2005,Yamaha,RXI/ER,121,1.25,2,,standard,Top Gun II
+2005,Yamaha,SX VENOM/ER,121,1.0,2,,standard,Top Gun II
+2006,Yamaha,APEX RTX/T/ER,121,1.25,2,,standard,Top Gun II
+2006,Yamaha,ATTAK,136,1.25,2,,standard,Top Gun II
+2006,Yamaha,NYTRO/ER,121,1.25,2,,standard,Top Gun II
+2006,Yamaha,RAGE RS,136,1.25,2,,standard,Top Gun II
+2006,Yamaha,RS VENTURE,144,1.25,2,,standard,Top Gun II
+2006,Yamaha,VECTOR GT/ER,121,1.25,2,,standard,Top Gun II
+2006,Yamaha,VENOM,121,1.0,2,,standard,Top Gun II
+2007,Yamaha,APEX GT,121,1.25,2,,standard,Top Gun II
+2007,Yamaha,APEX RTX/ER,121,1.25,2,,standard,Top Gun II
+2007,Yamaha,ATTAK/GT,136,1.25,2,,standard,Top Gun II
+2007,Yamaha,NYTRO/ER,121,1.25,2,,standard,Top Gun II
+2007,Yamaha,PHAZER/FX/GT,121,1.0,2,,standard,Top Gun II
+2007,Yamaha,RS RAGE/GT,136,1.25,2,,standard,Top Gun II
+2007,Yamaha,RS VECTOR GT/ER,121,1.25,2,,standard,Top Gun II
+2007,Yamaha,RS VENTURE/GT,144,1.25,2,,standard,Top Gun II
+2007,Yamaha,VENTURE LITE,144,1.25,2,,standard,Top Gun II
+2008,Yamaha,APEX LTX/GT,121,1.25,2,,standard,Top Gun II
+2008,Yamaha,APEX RTX,121,1.25,2,,standard,Top Gun II
+2008,Yamaha,ATTAK/GT,136,1.25,2,,standard,Top Gun II
+2008,Yamaha,NYTRO/FX,121,1.25,2,,standard,Top Gun II
+2008,Yamaha,PHAZER /RTX/GT,121,1.0,2,,standard,Top Gun II
+2008,Yamaha,RS VECTOR GT,121,1.25,2,,standard,Top Gun II
+2008,Yamaha,RS VECTOR LTX,136,1.25,2,,standard,Top Gun II
+2008,Yamaha,RS VENTURE/GT,144,1.25,2,,standard,Top Gun II
+2008,Yamaha,VENTURE LITE,144,1.25,2,,standard,Top Gun II
+2009,Yamaha,APEX LTX/GT/ER,121,1.25,2,,standard,Top Gun II
+2009,Yamaha,ATTAK/GT,136,1.25,2,,standard,Top Gun II
+2009,Yamaha,NYTRO/FX/RTX/XTX,121,1.25,2,,standard,Top Gun II
+2009,Yamaha,PHAZER/GT,121,1.0,2,,standard,Top Gun II
+2009,Yamaha,PHAZER/RTZ,121,1.25,2,,standard,Top Gun II
+2009,Yamaha,RS VECTOR GT/LTX,121,1.25,2,,standard,Top Gun II
+2009,Yamaha,RS VENTURE/GT,144,1.25,2,,standard,Top Gun II
+2009,Yamaha,VENTURE LITE,144,1.25,2,,standard,Top Gun II
+2010,Yamaha,APEX /GT,121,1.25,2,,standard,Top Gun II
+2010,Yamaha,APEX LTX,136,1.25,2,,standard,Top Gun II
+2010,Yamaha,APEX LTXGT,136,1.25,2,,standard,Top Gun II
+2010,Yamaha,NYTRO RTX SE,121,1.25,2,,standard,Top Gun II
+2010,Yamaha,NYTRO XTX,144,1.25,2,,standard,Top Gun II
+2010,Yamaha,NYTRO/FX/RTX,121,1.25,2,,standard,Top Gun II
+2010,Yamaha,PHAZER GT,121,1.0,2,,standard,Top Gun II
+2010,Yamaha,RS VECTOR GT,121,1.25,2,,standard,Top Gun II
+2010,Yamaha,RS VECTOR LT/XGT,136,1.25,2,,standard,Top Gun II
+2010,Yamaha,RS VENTURE/GT,144,1.25,2,,standard,Top Gun II
+2010,Yamaha,VENTURE LITE,144,1.25,2,,standard,Top Gun II
+2011,Yamaha,APEX XTX,144,1.25,2,,standard,Top Gun II
+2011,Yamaha,NYTRO FX XTX,144,1.25,2,,standard,Top Gun II
+2011,Yamaha,NYTRO RTX SE,121,1.25,2,,standard,Top Gun II
+2011,Yamaha,NYTRO/FX/RTX,121,1.25,2,,standard,Top Gun II
+2011,Yamaha,PHAZER GT,121,1.0,2,,standard,Top Gun II
+2011,Yamaha,PHAZER RTX,121,1.0,2,,standard,Top Gun II
+2011,Yamaha,RS VECTOR GT,121,1.25,2,,standard,Top Gun II
+2011,Yamaha,RS VECTOR LTX GT,136,1.25,2,,standard,Top Gun II
+2011,Yamaha,RS VENTURE/GT,144,1.25,2,,standard,Top Gun II
+2011,Yamaha,VENTURE LITE,144,1.25,2,,standard,Top Gun II
+2011,Yamaha,VENTURE RS,144,1.25,2,,standard,Top Gun II
+2012,Yamaha,APEX,128,1.25,2,,standard,Top Gun II
+2012,Yamaha,APEX SE,128,1.25,2,,standard,Top Gun II
+2012,Yamaha,APEX XTX,144,1.25,2,,standard,Top Gun II
+2012,Yamaha,FX NYTRO,121,1.25,2,,standard,Top Gun II
+2012,Yamaha,FX NYTRO RTX,121,1.25,1,,single-ply,Top Gun SP
+2012,Yamaha,FX NYTRO XTX,144,1.25,2,,standard,Top Gun II
+2012,Yamaha,PHAZER GT,121,1.0,2,,standard,Top Gun II
+2012,Yamaha,PHAZER RTX,121,1.0,2,,standard,Top Gun II
+2012,Yamaha,RS VECTOR GT,121,1.25,2,,standard,Top Gun II
+2012,Yamaha,RS VECTOR LTX,136,1.25,2,,standard,Top Gun II
+2012,Yamaha,RS VENTURE/GT,144,1.25,2,,standard,Top Gun II
+2012,Yamaha,VENTURE LITE,144,1.25,2,,standard,Top Gun II
+2012,Yamaha,VENTURE RS,144,1.25,2,,standard,Top Gun II
+2013,Yamaha,APEX,128,1.25,2,,standard,Top Gun II
+2013,Yamaha,APEX SE,128,1.25,2,,standard,Top Gun II
+2013,Yamaha,APEX XTX,144,1.25,2,,standard,Top Gun II
+2013,Yamaha,FX NYTRO,120,1.25,1,,single-ply,Top Gun SP
+2013,Yamaha,FX NYTRO RTX,120,1.25,1,,single-ply,Top Gun SP
+2013,Yamaha,PHAZER GT,121,1.0,2,,standard,Top Gun II
+2013,Yamaha,PHAZER RTX,121,1.0,2,,standard,Top Gun II
+2013,Yamaha,RS VECTOR,121,1.25,2,,standard,Top Gun II
+2013,Yamaha,RS VECTOR LTX,136,1.25,2,,standard,Top Gun II
+2013,Yamaha,RS VENTURE TF,151,1.25,2,,standard,Top Gun II
+2013,Yamaha,RS VENTURE/GT,144,1.25,2,,standard,Top Gun II
+2013,Yamaha,VENTURE LITE,144,1.25,2,,standard,Top Gun II
+2013,Yamaha,VENTURE MP,144,1.25,2,,standard,Top Gun II
+2014,Yamaha,APEX,128,1.25,2,,standard,Top Gun II
+2014,Yamaha,APEX SE,128,1.25,2,,standard,Top Gun II
+2014,Yamaha,APEX XTX,144,1.25,2,,standard,Top Gun II
+2014,Yamaha,NYTRO/FX,120,1.25,1,,single-ply,Top Gun SP
+2014,Yamaha,PHAZER RTX,121,1.0,2,,standard,Top Gun II
+2014,Yamaha,PHAZER XTX,144,1.5,2,,standard,Top Gun II
+2014,Yamaha,RS VECTOR,121,1.25,2,,standard,Top Gun II
+2014,Yamaha,RS VECTOR LTX,136,1.25,2,,standard,Top Gun II
+2014,Yamaha,RS VENTURE TF,151,1.25,2,,standard,Top Gun II
+2014,Yamaha,RS VENTURE/GT,144,1.25,2,,standard,Top Gun II
+2014,Yamaha,RS VIKING PRO,156,1.25,2,,standard,Top Gun II
+2014,Yamaha,SR VIPER/LTX/SE,137,1.25,2,,standard,Top Gun II
+2014,Yamaha,SR VIPER/RTX/SE,129,1.25,2,,standard,Top Gun II
+2014,Yamaha,SR VIPER/XTX/SE,141,1.6,1,,single-ply,Top Gun SP
+2014,Yamaha,VENTURE MP,144,1.25,2,,standard,Top Gun II
+2015,Yamaha,Apex / Apex SE,128,1.25,2,,standard,Top Gun II
+2015,Yamaha,Apex XTX,144,1.25,2,,standard,Top Gun II
+2015,Yamaha,Phazer RTX,121,1.0,2,,standard,Top Gun II
+2015,Yamaha,Phazer XTX,144,1.5,2,,standard,Top Gun II
+2015,Yamaha,RS Vector,121,1.25,2,,standard,Top Gun II
+2015,Yamaha,RS Vector LTX,136,1.25,2,,standard,Top Gun II
+2015,Yamaha,RS Venture,144,1.25,2,,standard,Top Gun II
+2015,Yamaha,RS Venture GT,144,1.25,2,,standard,Top Gun II
+2015,Yamaha,RS Venture TF,151,1.25,2,,standard,Top Gun II
+2015,Yamaha,RS Viking Professional,154,1.375,2,,standard,Top Gun II
+2015,Yamaha,SR VIPER S-TX DX,141,1.352,2,,standard,Top Gun II
+2015,Yamaha,SR VIPER XTX SE,141,1.6,1,,single-ply,Top Gun SP
+2015,Yamaha,SR Viper LTX SE / DX,137,1.25,2,,standard,Top Gun II
+2015,Yamaha,SR Viper RTX SE / LE / DX,129,1.25,2,,standard,Top Gun II
+2015,Yamaha,Venture MP,144,1.25,2,,standard,Top Gun II
+2016,Yamaha,Apex / Apex LE,129,1.25,2,,standard,Top Gun II
+2016,Yamaha,Apex XTX,146,1.25,2,,standard,Top Gun II
+2016,Yamaha,Phazer RTX,121,1.0,2,,standard,Top Gun II
+2016,Yamaha,Phazer XTX,144,1.5,2,,standard,Top Gun II
+2016,Yamaha,RS Vector / LE,129,1.25,2,,standard,Top Gun II
+2016,Yamaha,RS Vector XTX,146,1.25,2,,standard,Top Gun II
+2016,Yamaha,RS Venture,144,1.25,2,,standard,Top Gun II
+2016,Yamaha,RS Venture TF / LE / E-BAT,151,1.25,2,,standard,Top Gun II
+2016,Yamaha,SR VIPER S-TX 137 DX,137,1.6,2,,standard,Top Gun II
+2016,Yamaha,SR VIPER S-TX 146 DX,146,1.25,2,,standard,Top Gun II
+2016,Yamaha,SR VIPER XTX LE / SE,141,1.6,1,,single-ply,Top Gun SP
+2016,Yamaha,SR Viper LTX LE / SE / DX,137,1.25,2,,standard,Top Gun II
+2016,Yamaha,SR Viper RTX SE / LE / DX,141,1.25,2,,standard,Top Gun II
+2016,Yamaha,Venture MP,144,1.25,2,,standard,Top Gun II
+2017,Yamaha,Apex / Apex LE,129,1.25,2,,standard,Top Gun II
+2017,Yamaha,Apex XTX,146,1.25,2,,standard,Top Gun II
+2017,Yamaha,Phazer RTX,121,1.0,2,,standard,Top Gun II
+2017,Yamaha,Phazer XTX,144,1.5,2,,standard,Top Gun II
+2017,Yamaha,RS Vector / LE,129,1.25,2,,standard,Top Gun II
+2017,Yamaha,RS Vector XTX,146,1.25,2,,standard,Top Gun II
+2017,Yamaha,RS Venture,144,1.25,2,,standard,Top Gun II
+2017,Yamaha,RS Venture TF / LE / BAT,151,1.25,2,,standard,Top Gun II
+2017,Yamaha,SR Viper LTX LE / SE / DX,137,1.25,2,,standard,Top Gun II
+2017,Yamaha,SR Viper RTX SE / DX,129,1.25,2,,standard,Top Gun II
+2017,Yamaha,SR Viper S-TX 137 DX,137,1.6,2,,standard,Top Gun II
+2017,Yamaha,SR Viper S-TX 146 DX,146,1.25,2,,standard,Top Gun II
+2017,Yamaha,SR Viper XTX SE,141,1.6,1,,single-ply,Top Gun SP
+2017,Yamaha,Sidewinder LTX LE/SE/DX,137,1.25,2,,standard,Top Gun II
+2017,Yamaha,Sidewinder RTX LE/SE,129,1.25,2,,standard,Top Gun II
+2017,Yamaha,Sidewinder STX DX,137,1.6,2,,standard,Top Gun II
+2017,Yamaha,Sidewinder XTX SE,141,1.6,1,,single-ply,Top Gun SP
+2017,Yamaha,Venture MP,144,1.25,2,,standard,Top Gun II
+2018,Yamaha,Apex LE,129,1.25,2,,standard,Top Gun II
+2018,Yamaha,Phazer XTX,144,1.5,2,,standard,Top Gun II
+2018,Yamaha,RS Vector,129,1.25,2,,standard,Top Gun II
+2018,Yamaha,RS Venture,144,1.25,2,,standard,Top Gun II
+2018,Yamaha,RS Venture TF / BAT,151,1.25,2,,standard,Top Gun II
+2018,Yamaha,SR Venture DX,146,1.25,2,,standard,Top Gun II
+2018,Yamaha,SR Viper LTX LE / DX,137,1.25,2,,standard,Top Gun II
+2018,Yamaha,SR Viper RTX,129,1.25,2,,standard,Top Gun II
+2018,Yamaha,SR Viper XTX SE,141,1.6,1,,single-ply,Top Gun SP
+2018,Yamaha,Sidewinder LTX LE/SE/DX,137,1.25,2,,standard,Top Gun II
+2018,Yamaha,Sidewinder RTX LE/SE,129,1.25,2,,standard,Top Gun II
+2018,Yamaha,Sidewinder STX DX 137,137,1.25,2,,standard,Top Gun II
+2018,Yamaha,Sidewinder STX DX 146,146,1.25,2,,standard,Top Gun II
+2018,Yamaha,Sidewinder XTX SE 141,141,1.6,2,,standard,Top Gun II
+2018,Yamaha,Venture MP,144,1.25,2,,standard,Top Gun II
+2019,Yamaha,SR Viper LTX,137,1.25,2,,standard,Top Gun II
+2019,Yamaha,Sidewinder LTX DX,137,1.25,2,,standard,Top Gun II
+2019,Yamaha,Sidewinder LTX LE,137,1.6,2,,standard,Top Gun II
+2019,Yamaha,Sidewinder LTX SE,137,1.25,2,,standard,Top Gun II
+2019,Yamaha,Sidewinder SRX LE,137,1.0,2,,standard,Top Gun II
+2019,Yamaha,Sidewinder XTX SE 141,141,1.6,1,,single-ply,Top Gun SP
+2020,Yamaha,RS Venture TF,151,1.25,2,,standard,Top Gun II
+2020,Yamaha,SR Viper LTX GT / SE,137,1.25,2,,standard,Top Gun II
+2020,Yamaha,Sidewinder LTX GT,137,1.25,2,,standard,Top Gun II
+2020,Yamaha,Sidewinder LTX LE,137,1.25,2,,standard,Top Gun II
+2020,Yamaha,Sidewinder LTX SE,137,1.25,2,,standard,Top Gun II
+2020,Yamaha,Sidewinder SRX LE,137,1.0,2,,standard,Top Gun II
+2020,Yamaha,Sidewinder STX GT,146,1.25,2,,standard,Top Gun II
+2020,Yamaha,Sidewinder XTX LE 146,146,1.6,2,,standard,Top Gun II
+2021,Yamaha,RS VENTURE TF,151,1.25,2,,standard,Top Gun II
+2021,Yamaha,SIDEWINDER L-TX GT,137,1.25,2,,standard,Top Gun II
+2021,Yamaha,SIDEWINDER L-TX SE,137,1.25,2,,standard,Top Gun II
+2021,Yamaha,SIDEWINDER S-TX GT,146,1.25,2,,standard,Top Gun II
+2021,Yamaha,SIDEWINDER X-TX LE 146,146,1.6,2,,standard,Top Gun II
+2021,Yamaha,SRVIPER L-TX GT,137,1.25,2,,standard,Top Gun II
+2021,Yamaha,SXVENOM,137,1.0,1,,single-ply,Top Gun SP
+2021,Yamaha,Sidewinder L-TX LE,137,1.25,2,,standard,Top Gun II
+2021,Yamaha,Sidewinder SRX LE,137,1.0,2,,standard,Top Gun II
+2021,Yamaha,TRANSPORTER LITE,146,1.6,2,,standard,Top Gun II
+2022,Yamaha,RS Venture TF,151,1.25,2,,standard,Top Gun II
+2022,Yamaha,SR Viper L-TX GT,137,1.25,2,,standard,Top Gun II
+2022,Yamaha,SX Venom,137,1.0,1,,single-ply,Top Gun SP
+2022,Yamaha,Sidewinder L-TX GT EPS,137,1.25,2,,standard,Top Gun II
+2022,Yamaha,Sidewinder L-TX LE,137,1.25,2,,standard,Top Gun II
+2022,Yamaha,Sidewinder L-TX SE,137,1.25,2,,standard,Top Gun II
+2022,Yamaha,Sidewinder S-TX GT EPS,146,1.25,2,,standard,Top Gun II
+2022,Yamaha,Sidewinder SRX LE,137,1.0,2,,standard,Top Gun II
+2022,Yamaha,Sidewinder X-TX LE,146,1.6,2,,standard,Top Gun II
+2022,Yamaha,Transporter Lite,146,1.6,1,,single-ply,Top Gun SP
+2022,Yamaha,Transporter Lite 2-up,146,1.6,1,,single-ply,Top Gun SP
+2023,Yamaha,RS Venture TF,151,1.25,2,,standard,Top Gun II
+2023,Yamaha,SR Viper L-TX GT,137,1.25,2,,standard,Top Gun II
+2023,Yamaha,SX Venom,137,1.0,1,,single-ply,Top Gun SP
+2023,Yamaha,Sidewinder L-TX GT EPS,137,1.25,2,,standard,Top Gun II
+2023,Yamaha,Sidewinder L-TX LE,137,1.25,2,,standard,Top Gun II
+2023,Yamaha,Sidewinder L-TX LE EPS,137,1.25,2,,standard,Top Gun II
+2023,Yamaha,Sidewinder L-TX SE,137,1.25,2,,standard,Top Gun II
+2023,Yamaha,Sidewinder S-TX GT EPS,146,1.25,2,,standard,Top Gun II
+2023,Yamaha,Sidewinder SRX LE,137,1.0,2,,standard,Top Gun II
+2023,Yamaha,Sidewinder SRX LE EPS,137,1.0,2,,standard,Top Gun II
+2023,Yamaha,Sidewinder X-TX LE,146,1.6,2,,standard,Top Gun II
+2023,Yamaha,Transporter Lite,146,1.6,1,,single-ply,Top Gun SP
+2023,Yamaha,Transporter Lite 2-up,146,1.6,1,,single-ply,Top Gun SP
+2024,Yamaha,SR Viper L-TX GT,137,1.25,2,,standard,Top Gun II
+2024,Yamaha,SX Venom,137,1.0,1,,single-ply,Top Gun SP
+2024,Yamaha,Sidewinder L-TX GT EPS,137,1.25,2,,standard,Top Gun II
+2024,Yamaha,Sidewinder L-TX LE EPS,137,1.25,2,,standard,Top Gun II
+2024,Yamaha,Sidewinder L-TX SE,137,1.25,2,,standard,Top Gun II
+2024,Yamaha,Sidewinder S-TX GT EPS,146,1.25,2,,standard,Top Gun II
+2024,Yamaha,Sidewinder SRX LE EPS,137,1.0,2,,standard,Top Gun II
+2024,Yamaha,Sidewinder X-TX LE,146,1.6,2,,standard,Top Gun II
+2024,Yamaha,Transporter Lite,146,1.6,1,,single-ply,Top Gun SP
+2024,Yamaha,Transporter Lite 2-up,146,1.6,1,,single-ply,Top Gun SP
+2025,Yamaha,SR Viper L-TX GT,137,1.25,2,,standard,Top Gun II
+2025,Yamaha,SX Venom,121,1.0,1,,single-ply,Top Gun SP
+2025,Yamaha,Sidewinder L-TX GT EPS,137,1.25,2,,standard,Top Gun II
+2025,Yamaha,Sidewinder L-TX LE EPS,137,1.25,2,,standard,Top Gun II
+2025,Yamaha,Sidewinder L-TX SE,137,1.25,2,,standard,Top Gun II
+2025,Yamaha,Sidewinder S-TX GT EPS,146,1.25,2,,standard,Top Gun II
+2025,Yamaha,Sidewinder SRX LE EPS,137,1.0,2,,standard,Top Gun II
+2025,Yamaha,Sidewinder X-TX LE EPS,146,1.6,2,,standard,Top Gun II
+2025,Yamaha,Transporter Lite,146,1.6,1,,single-ply,Top Gun SP
+2025,Yamaha,Transporter Lite 2-up,146,1.6,1,,single-ply,Top Gun SP

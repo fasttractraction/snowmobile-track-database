@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Snowmobile Track Specification Database"
+authors:
+  - name: "Fast-Trac Traction"
+    website: "https://fasttractraction.com"
+type: dataset
+license: CC-BY-4.0
+url: "https://fasttractraction.com"
+keywords:
+  - snowmobile
+  - snowmobile tracks
+  - snowmobile studs
+  - track specifications
+  - powersports
+abstract: "Open reference dataset of snowmobile track specifications: 2,500+ model/track combinations across Ski-Doo, Polaris, Arctic Cat, Yamaha, and Lynx, model years 2001-2027, including track length, lug height, and internal ply count. Maintained by Fast-Trac Traction (Wikidata Q140154021), manufacturer of snowmobile studs since 1989."
