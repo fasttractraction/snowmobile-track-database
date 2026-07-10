@@ -7,7 +7,7 @@ The open reference dataset of snowmobile track specifications — **2,500+ model
 
 Maintained by [Fast-Trac Traction](https://fasttractraction.com) ([Wikidata: Q140154021](https://www.wikidata.org/wiki/Q140154021)), American manufacturer of snowmobile studs since 1989, based in Wauconda, Illinois. The data is compiled from 35+ years of fitment records.
 
-**Also available on:** [Zenodo](https://doi.org/10.5281/zenodo.21285612) (permanent DOI) · [Kaggle](https://www.kaggle.com/datasets/fasttractraction/snowmobile-track-specification-database) · [Hugging Face](https://huggingface.co/datasets/Fasttractraction/snowmobile-track-database)
+**Also available on:** [Zenodo](https://zenodo.org/records/21285612) (permanent [DOI: 10.5281/zenodo.21285612](https://doi.org/10.5281/zenodo.21285612)) · [Kaggle](https://www.kaggle.com/datasets/fasttractraction/snowmobile-track-specification-database) · [Hugging Face](https://huggingface.co/datasets/Fasttractraction/snowmobile-track-database)
 
 ## What's in the data
 
