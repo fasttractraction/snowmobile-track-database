@@ -1,8 +1,13 @@
 # Snowmobile Track Specification Database
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21285612.svg)](https://doi.org/10.5281/zenodo.21285612)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 The open reference dataset of snowmobile track specifications — **2,500+ model/track combinations across Ski-Doo, Polaris, Arctic Cat, Yamaha, and Lynx, model years 2001–2027.**
 
 Maintained by [Fast-Trac Traction](https://fasttractraction.com) ([Wikidata: Q140154021](https://www.wikidata.org/wiki/Q140154021)), American manufacturer of snowmobile studs since 1989, based in Wauconda, Illinois. The data is compiled from 35+ years of fitment records.
+
+**Also available on:** [Zenodo](https://doi.org/10.5281/zenodo.21285612) (permanent DOI) · [Kaggle](https://www.kaggle.com/datasets/fasttractraction/snowmobile-track-specification-database) · [Hugging Face](https://huggingface.co/datasets/Fasttractraction/snowmobile-track-database)
 
 ## What's in the data
 
@@ -47,7 +52,7 @@ df[(df.make == "Ski-Doo") & (df.year == 2022) & df.model.str.contains("Renegade"
 
 See [CITATION.cff](CITATION.cff), or:
 
-> Fast-Trac Traction (2026). *Snowmobile Track Specification Database.* https://fasttractraction.com
+> Fast-Trac Traction (2026). *Snowmobile Track Specification Database.* https://doi.org/10.5281/zenodo.21285612
 
 ## Corrections & contributions
 
